@@ -37,6 +37,25 @@ a{color:#1F5FBF}a:hover{color:#174A96}
 .err{color:#B42318;font-size:14px;margin:12px 0 0}
 :focus-visible{outline:3px solid #7FB2F0;outline-offset:2px}
 [hidden]{display:none!important}
+.opt{transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease}
+.opt:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(11,18,32,.08);border-color:#9DB8DE}
+.opt:active{transform:scale(.98)}
+.opt.on{animation:pick .32s ease}
+@keyframes pick{0%{transform:scale(1)}40%{transform:scale(1.035)}100%{transform:scale(1)}}
+.btn{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,95,191,.25)}
+#q-bar{transition:width .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-36px)}to{opacity:1;transform:none}}
+@keyframes shake{0%,100%{transform:none}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.m-rise{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.m-inR{animation:inR .4s cubic-bezier(.2,.7,.2,1) both}
+.m-inL{animation:inL .4s cubic-bezier(.2,.7,.2,1) both}
+.m-shake{animation:shake .4s ease}
+.m-d{animation:rise .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0) * 60ms)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -51,7 +70,7 @@ a{color:#1F5FBF}a:hover{color:#174A96}
 </div>
 </header>
 <main style="max-width: 760px; margin: 0 auto; padding: 56px 24px 80px">
-<section id="s-intro" class="card" style="padding: 56px 40px; text-align: center">
+<section id="s-intro" class="card m-rise" style="padding: 56px 40px; text-align: center">
 <div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F5FBF">Free · 7 questions</div>
 <h1 class="serif" style="font-size: clamp(36px, 5vw, 52px); line-height: 1.08; margin: 16px 0 0">How much could AI take <em style="color: #1F5FBF">off your plate</em>?</h1>
 <p style="font-size: 18px; line-height: 1.6; color: #3F4651; margin: 20px auto 0; max-width: 520px">Answer a few questions about how your business runs. You'll get a fit score and a short plan with the first three things worth automating.</p>
@@ -124,22 +143,26 @@ a{color:#1F5FBF}a:hover{color:#174A96}
     { id: 'tasks', multi: true, text: 'What eats the most time each week?', hint: 'Choose all that apply.', opts: ['Scheduling and rescheduling', 'Answering the same questions', 'Following up with leads', 'Data entry and paperwork', 'Quotes and invoices', 'Asking for reviews'] },
     { id: 'tools', multi: true, text: 'Which tools do you already use?', hint: 'Choose all that apply.', opts: ['Google or Outlook calendar', 'A CRM', 'Booking software', 'QuickBooks or invoicing', 'None of these yet'] }
   ];
-  var n = Q.length, step = -1, a = {};
+  var n = Q.length, step = -1, a = {}, busy = false;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function anim(el, c) { if (!el) return; el.classList.remove('m-rise', 'm-inR', 'm-inL', 'm-shake'); void el.offsetWidth; el.classList.add(c); }
   var $ = function (id) { return document.getElementById(id); };
-  function show(id) { ['s-intro', 's-q', 's-contact', 's-result'].forEach(function (s) { $(s).hidden = s !== id; }); window.scrollTo(0, 0); }
+  function show(id) { var was = !$(id).hidden; ['s-intro', 's-q', 's-contact', 's-result'].forEach(function (s) { $(s).hidden = s !== id; }); if (!was) { window.scrollTo(0, 0); anim(id === 's-result' || id === 's-intro' ? $(id) : $(id).querySelector('.card'), 'm-rise'); } return was; }
   function go(k) {
+    var dir = k >= step ? 'm-inR' : 'm-inL'; busy = false;
     step = k;
     if (step < 0) return show('s-intro');
     if (step >= n) { show('s-contact'); $('s-contact').querySelector('h2').focus(); return; }
     var q = Q[step];
-    show('s-q');
+    if (show('s-q')) anim($('s-q').querySelector('.card'), dir);
     $('q-num').textContent = 'Question ' + (step + 1) + ' of ' + n;
     var pct = Math.round(step / n * 100); $('q-pct').textContent = pct + '%'; $('q-bar').style.width = pct + '%';
     $('q-text').textContent = q.text; $('q-hint').textContent = q.hint;
     $('b-next').hidden = !q.multi;
     var box = $('q-opts'); box.innerHTML = '';
     q.opts.forEach(function (o) {
-      var b = document.createElement('button'); b.type = 'button'; b.className = 'opt'; b.textContent = o;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'opt m-d'; b.style.setProperty('--i', box.children.length); b.textContent = o;
+      b.addEventListener('animationend', function (e) { if (e.animationName === 'rise') b.classList.remove('m-d'); });
       var sel = q.multi ? (a[q.id] || []).indexOf(o) >= 0 : a[q.id] === o;
       b.classList.toggle('on', sel); b.setAttribute('aria-pressed', sel);
       b.addEventListener('click', function () {
@@ -147,7 +170,11 @@ a{color:#1F5FBF}a:hover{color:#174A96}
           var cur = a[q.id] || []; var i = cur.indexOf(o);
           if (i >= 0) cur.splice(i, 1); else cur.push(o);
           a[q.id] = cur; b.classList.toggle('on', i < 0); b.setAttribute('aria-pressed', i < 0);
-        } else { a[q.id] = o; go(step + 1); }
+        } else {
+          if (busy) return; busy = true; a[q.id] = o;
+          [].forEach.call(box.children, function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+          setTimeout(function () { go(step + 1); }, RM ? 0 : 260);
+        }
       });
       box.appendChild(b);
     });
@@ -191,7 +218,7 @@ a{color:#1F5FBF}a:hover{color:#174A96}
     e.preventDefault();
     var f = e.target;
     var ok = f.name.value.trim() && f.business.value.trim() && /\S+@\S+\.\S+/.test(f.email.value) && f.consent.checked;
-    $('c-err').hidden = !!ok; if (!ok) return;
+    $('c-err').hidden = !!ok; if (!ok) { anim(f, 'm-shake'); return; }
     var p = plan(f.name.value, f.business.value.trim());
     var data = {
       'form-name': 'readiness-quiz', name: f.name.value, business: f.business.value, email: f.email.value, phone: f.phone.value, consent: 'yes',
@@ -199,17 +226,20 @@ a{color:#1F5FBF}a:hover{color:#174A96}
       tasks: (a.tasks || []).join('; '), tools: (a.tools || []).join('; '), score: p.score, plan: p.recs.map(function (r) { return r[0]; }).join('; ')
     };
     fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() }).catch(function () {});
-    $('ring').style.background = 'conic-gradient(' + A + ' ' + Math.round(p.score * 3.6) + 'deg, #24324A 0deg)';
-    $('r-score').textContent = p.score; $('r-verdict').textContent = p.verdict; $('r-sub').textContent = p.sub; $('r-h3').textContent = p.h3;
+    function ring(v) { $('ring').style.background = 'conic-gradient(' + A + ' ' + Math.round(v * 3.6) + 'deg, #24324A 0deg)'; $('r-score').textContent = Math.round(v); }
+    ring(RM ? p.score : 0); $('r-verdict').textContent = p.verdict; $('r-sub').textContent = p.sub; $('r-h3').textContent = p.h3;
     $('r-recs').innerHTML = '';
     p.recs.forEach(function (r, i) {
       var d = document.createElement('div');
       d.style.cssText = 'background:#FFFFFF;border:1px solid #DCE3EE;border-radius:16px;padding:24px 26px;display:flex;gap:18px';
       d.innerHTML = '<div style="flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:#E8F0FB;color:' + A + ';font-weight:700;display:flex;align-items:center;justify-content:center">' + (i + 1) + '</div><div><div style="font-weight:700;font-size:18px"></div><p style="margin:6px 0 0;color:#3F4651;line-height:1.6"></p></div>';
       d.querySelector('div > div > div').textContent = r[0]; d.querySelector('p').textContent = r[1];
+      d.className = 'm-d'; d.style.setProperty('--i', i + 4);
       $('r-recs').appendChild(d);
     });
     show('s-result'); $('r-verdict').focus();
+    $('r-h3').className = 'serif m-d'; $('r-h3').style.setProperty('--i', 3);
+    if (!RM) { var t0 = null, D = 1400; setTimeout(function () { requestAnimationFrame(function tick(t) { t0 = t0 || t; var k = Math.min((t - t0) / D, 1); ring(p.score * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); }); }, 250); }
   });
 })();
 
