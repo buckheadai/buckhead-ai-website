@@ -100,7 +100,8 @@ a{color:#1F5FBF}a:hover{color:#174A96}
 <label style="font-weight: 600; font-size: 15px">Email<input class="fld" type="email" name="email" required placeholder="john@yourbusiness.com" autocomplete="email"></label>
 <label style="font-weight: 600; font-size: 15px">Phone (optional)<input class="fld" type="tel" name="phone" placeholder="(404) 555-0100" autocomplete="tel"></label>
 </div>
-<label style="display: flex; gap: 12px; align-items: flex-start; margin-top: 22px; font-size: 14px; color: #3F4651; line-height: 1.5"><input type="checkbox" name="consent" required style="width: 20px; height: 20px; margin-top: 1px; flex: 0 0 auto; accent-color: #1F5FBF"><span>It's OK for Buckhead AI to email me my results and follow up about them. No spam, unsubscribe anytime. <a href="/privacy">Privacy policy</a>.</span></label>
+<label style="display: flex; gap: 12px; align-items: flex-start; margin-top: 22px; font-size: 14px; color: #3F4651; line-height: 1.5"><input type="checkbox" name="consent" required style="width: 20px; height: 20px; margin-top: 1px; flex: 0 0 auto; accent-color: #1F5FBF"><span>Buckhead AI may email me my results and follow up about them. Unsubscribe anytime. I agree to the <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>.</span></label>
+<label style="display: flex; gap: 12px; align-items: flex-start; margin-top: 12px; font-size: 13px; color: #5B6472; line-height: 1.5"><input type="checkbox" name="call_text_consent" style="width: 20px; height: 20px; margin-top: 1px; flex: 0 0 auto; accent-color: #1F5FBF"><span>Optional: Buckhead AI may also call or text me at the number above about my results, including with automated technology or an AI voice. Consent isn't required to buy anything. Msg &amp; data rates may apply. Reply STOP to opt out.</span></label>
 <p class="err" id="c-err" hidden>Please fill in your name, business, a valid email and the checkbox.</p>
 <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 28px; gap: 12px">
 <button type="button" class="back" id="b-back2">← Back</button>
@@ -129,7 +130,7 @@ a{color:#1F5FBF}a:hover{color:#174A96}
 <form name="readiness-quiz" data-netlify="true" netlify-honeypot="company_url" hidden>
 <input name="name"><input name="business"><input name="email"><input name="phone"><input name="consent">
 <input name="type"><input name="team"><input name="calls"><input name="missed"><input name="speed"><input name="tasks"><input name="tools">
-<input name="score"><input name="plan"><input name="company_url">
+<input name="score"><input name="plan"><input name="call_text_consent"><input name="consent_version"><input name="company_url">
 </form>
 <script>
 (function () {
@@ -221,7 +222,7 @@ a{color:#1F5FBF}a:hover{color:#174A96}
     $('c-err').hidden = !!ok; if (!ok) { anim(f, 'm-shake'); return; }
     var p = plan(f.name.value, f.business.value.trim());
     var data = {
-      'form-name': 'readiness-quiz', name: f.name.value, business: f.business.value, email: f.email.value, phone: f.phone.value, consent: 'yes',
+      'form-name': 'readiness-quiz', name: f.name.value, business: f.business.value, email: f.email.value, phone: f.phone.value, consent: 'yes', call_text_consent: f.call_text_consent.checked ? 'yes' : 'no', consent_version: '2026-12-08',
       type: a.type || '', team: a.team || '', calls: a.calls || '', missed: a.missed || '', speed: a.speed || '',
       tasks: (a.tasks || []).join('; '), tools: (a.tools || []).join('; '), score: p.score, plan: p.recs.map(function (r) { return r[0]; }).join('; ')
     };

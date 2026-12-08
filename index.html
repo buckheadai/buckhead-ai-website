@@ -160,7 +160,7 @@ details{overflow:hidden}
 <div id="pane-live" style="padding: 28px; text-align: center; display: none">
 <button type="button" id="live-btn" aria-label="Start live demo" class="round" style="width: 76px; height: 76px"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"></path></svg></button>
 <div id="live-title" style="font-weight: 700; font-size: 18px; margin-top: 14px">Tap to talk to the AI</div>
-<div id="live-note" style="color: #9AA6B8; font-size: 14px; margin-top: 6px">Uses your microphone · 2-minute limit · 2 demos per visitor</div>
+<div id="live-note" style="color: #9AA6B8; font-size: 14px; margin-top: 6px">You’re talking with an AI. Uses your mic · 2-minute limit · 2 demos per visitor<br><span style="font-size:12px">By tapping, you agree the call may be recorded and transcribed. <a href="/privacy" style="color:#9AA6B8">Privacy</a></span></div>
 </div>
 <div style="border-top: 1px solid #24324A; padding: 20px 24px; font-size: 14px; line-height: 1.55" aria-live="polite">
 <div style="color: #7FB2F0; font-weight: 700; font-size: 12px; letter-spacing: .1em; text-transform: uppercase">Transcript</div>
@@ -280,7 +280,9 @@ details{overflow:hidden}
 </div>
 <label class="fl" style="margin-top: 16px">Business type<select class="fld" name="industry"><option value="service">Home services (HVAC, plumbing, roofing)</option><option value="restaurant">Restaurant / food &amp; beverage</option><option value="medical">Healthcare / med spa / dental</option><option value="realestate">Real estate</option><option value="beauty">Beauty / salon / wellness</option><option value="legal">Legal / professional services</option><option value="auto">Auto services</option><option value="retail">Retail / e-commerce</option><option value="other">Other</option></select></label>
 <label class="fl" style="margin-top: 16px">What would you most like to take off your plate?<textarea class="fld" name="message" rows="3" style="padding-top: 12px; min-height: 96px" placeholder="e.g. We miss calls after 5pm and follow-ups slip through the cracks."></textarea></label>
-<label style="display: flex; gap: 10px; margin-top: 16px; font-size: 14px; color: #3F4651; line-height: 1.5"><input type="checkbox" name="consent" required style="width: 20px; height: 20px; flex: 0 0 auto; accent-color: #1F5FBF">It's OK for Buckhead AI to contact me about my request. See our <a href="/privacy">privacy policy</a>.</label>
+<label style="display: flex; gap: 10px; margin-top: 16px; font-size: 14px; color: #3F4651; line-height: 1.5"><input type="checkbox" name="consent" value="yes" required style="width: 20px; height: 20px; flex: 0 0 auto; accent-color: #1F5FBF"><span>Buckhead AI may email me about my request. I agree to the <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>.</span></label>
+<label style="display: flex; gap: 10px; margin-top: 12px; font-size: 13px; color: #5B6472; line-height: 1.5"><input type="checkbox" name="call_text_consent" value="yes" style="width: 20px; height: 20px; flex: 0 0 auto; accent-color: #1F5FBF"><span>Optional: Buckhead AI may also call or text me at the number above about my request, including with automated technology or an AI voice. Consent isn't required to buy anything. Msg &amp; data rates may apply. Reply STOP to opt out.</span></label>
+<input type="hidden" name="consent_version" value="2026-12-08">
 <button type="submit" class="btn" style="background: #1F5FBF; color: #FFFFFF; margin-top: 20px; width: 100%">Request my free discovery call →</button>
 <p style="font-size: 13px; color: #5B6472; margin: 12px 0 0; text-align: center">We reply within one business day with times that work.</p>
 </form>
