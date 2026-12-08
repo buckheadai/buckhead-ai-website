@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Readiness Quiz | Buckhead AI</title>
+<meta name="description" content="Take the free 2-minute AI Readiness Quiz. Buckhead AI sets up AI agents for small businesses, based in Atlanta and serving clients nationwide: AI receptionists that answer every call, instant lead follow-up and custom automations. Usually live in under three weeks.">
+<link rel="canonical" href="https://buckheadai.co/quiz">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1220">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buckheadai.co/quiz">
+<meta property="og:title" content="Buckhead AI | AI Agents for Small Businesses">
+<meta property="og:description" content="AI receptionists that answer every call, instant lead follow-up and custom automations, usually live in under three weeks.">
+<meta property="og:image" content="https://buckheadai.co/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F7FB}
+a{color:#1F5FBF}a:hover{color:#174A96}
+.serif{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:0}
+.btn:hover{filter:brightness(.93)}
+.fld{display:block;width:100%;box-sizing:border-box;min-height:50px;margin-top:8px;padding:0 14px;border:1px solid #C9D3E2;border-radius:10px;font:inherit;font-size:16px;color:#0B1220;background:#FFFFFF}
+</style>
+
+<style>
+.opt{text-align:left;min-height:56px;padding:0 18px;border-radius:12px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;background:#FFFFFF;color:#0B1220;border:1px solid #C9D3E2}
+.opt.on{background:#E8F0FB;border:2px solid #1F5FBF}
+.card{background:#FFFFFF;border:1px solid #DCE3EE;border-radius:24px}
+.back{background:transparent;border:0;font:inherit;font-weight:600;color:#3F4651;cursor:pointer;min-height:44px}
+.err{color:#B42318;font-size:14px;margin:12px 0 0}
+:focus-visible{outline:3px solid #7FB2F0;outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div style="font-family: Manrope, system-ui, sans-serif; color: #0B1220; background: #F4F7FB; min-height: 100vh">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E6EBF3">
+<div style="max-width: 1180px; margin: 0 auto; padding: 0 32px; min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0B1220">
+<svg width="34" height="30" viewBox="0 0 600 520" aria-hidden="true"><g fill="#1F5FBF"><path d="M178 224 C98 198 50 120 66 4 C88 112 148 178 232 212 Z"></path><path d="M128 184 C104 134 102 72 120 16 C134 74 144 128 170 202 Z"></path><g transform="translate(600 0) scale(-1 1)"><path d="M178 224 C98 198 50 120 66 4 C88 112 148 178 232 212 Z"></path><path d="M128 184 C104 134 102 72 120 16 C134 74 144 128 170 202 Z"></path></g><path d="M176 208 L258 208 L260 236 Q300 258 340 236 L342 208 L424 208 Q434 208 432 220 Q422 288 364 316 L360 410 Q334 466 300 506 Q266 466 240 410 L236 316 Q178 288 168 220 Q166 208 176 208 Z"></path></g></svg>
+<span class="serif" style="font-size: 21px; font-weight: 600">Buckhead AI</span>
+</a>
+<span style="font-size: 14px; font-weight: 600; color: #5B6472">AI Readiness Quiz · about 2 minutes</span>
+</div>
+</header>
+<main style="max-width: 760px; margin: 0 auto; padding: 56px 24px 80px">
+<section id="s-intro" class="card" style="padding: 56px 40px; text-align: center">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F5FBF">Free · 7 questions</div>
+<h1 class="serif" style="font-size: clamp(36px, 5vw, 52px); line-height: 1.08; margin: 16px 0 0">How much could AI take <em style="color: #1F5FBF">off your plate</em>?</h1>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4651; margin: 20px auto 0; max-width: 520px">Answer a few questions about how your business runs. You'll get a readiness score and a short plan with the first three things worth automating.</p>
+<button type="button" class="btn" id="b-start" style="background: #1F5FBF; color: #FFFFFF; margin-top: 32px">Start the quiz →</button>
+<div style="font-size: 14px; color: #5B6472; margin-top: 16px">No sales pitch. Your answers stay with us.</div>
+</section>
+<section id="s-q" hidden>
+<div style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: #5B6472"><span id="q-num"></span><span id="q-pct"></span></div>
+<div style="height: 6px; border-radius: 6px; background: #DCE3EE; margin-top: 10px; overflow: hidden"><div id="q-bar" style="height: 6px; background: #1F5FBF; width: 0%"></div></div>
+<div class="card" style="padding: 40px 32px; margin-top: 24px">
+<h2 class="serif" id="q-text" style="font-size: 32px; line-height: 1.15; margin: 0" tabindex="-1"></h2>
+<p id="q-hint" style="color: #5B6472; margin: 10px 0 0; font-size: 15px"></p>
+<div id="q-opts" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 28px"></div>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 28px; gap: 12px">
+<button type="button" class="back" id="b-back">← Back</button>
+<button type="button" class="btn" id="b-next" style="background: #1F5FBF; color: #FFFFFF">Next →</button>
+</div></div>
+</section>
+<section id="s-contact" hidden>
+<form id="f-contact" class="card" style="padding: 44px 32px" novalidate>
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F5FBF">Almost done</div>
+<h2 class="serif" style="font-size: 34px; line-height: 1.12; margin: 12px 0 0" tabindex="-1">Where should we send your plan?</h2>
+<p style="color: #3F4651; line-height: 1.6; margin: 12px 0 0">We'll show your results now and follow up by email.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 28px">
+<label style="font-weight: 600; font-size: 15px">Your name<input class="fld" name="name" required placeholder="John Stevens" autocomplete="name"></label>
+<label style="font-weight: 600; font-size: 15px">Business name<input class="fld" name="business" required placeholder="Stevens Heating &amp; Air" autocomplete="organization"></label>
+<label style="font-weight: 600; font-size: 15px">Email<input class="fld" type="email" name="email" required placeholder="john@yourbusiness.com" autocomplete="email"></label>
+<label style="font-weight: 600; font-size: 15px">Phone (optional)<input class="fld" type="tel" name="phone" placeholder="(404) 555-0100" autocomplete="tel"></label>
+</div>
+<label style="display: flex; gap: 12px; align-items: flex-start; margin-top: 22px; font-size: 14px; color: #3F4651; line-height: 1.5"><input type="checkbox" name="consent" required style="width: 20px; height: 20px; margin-top: 1px; flex: 0 0 auto; accent-color: #1F5FBF"><span>It's OK for Buckhead AI to email me my results and follow up about them. No spam, unsubscribe anytime. <a href="/privacy">Privacy policy</a>.</span></label>
+<p class="err" id="c-err" hidden>Please fill in your name, business, a valid email and the checkbox.</p>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 28px; gap: 12px">
+<button type="button" class="back" id="b-back2">← Back</button>
+<button type="submit" class="btn" style="background: #1F5FBF; color: #FFFFFF">See my results →</button>
+</div></form>
+</section>
+<section id="s-result" hidden>
+<div style="background: #0B1220; color: #FFFFFF; border-radius: 24px; padding: 44px 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div id="ring" style="width: 140px; height: 140px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: 0 0 auto">
+<div style="width: 112px; height: 112px; border-radius: 50%; background: #0B1220; display: flex; flex-direction: column; align-items: center; justify-content: center"><span class="serif" id="r-score" style="font-size: 40px"></span><span style="font-size: 12px; color: #9AA6B8">out of 100</span></div></div>
+<div style="flex: 1 1 300px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #7FB2F0">Your AI readiness</div>
+<h2 class="serif" id="r-verdict" style="font-size: 32px; line-height: 1.15; margin: 10px 0 0" tabindex="-1"></h2>
+<p id="r-sub" style="color: #C5CEDB; line-height: 1.6; margin: 10px 0 0"></p>
+</div></div>
+<h3 class="serif" id="r-h3" style="font-size: 28px; margin: 40px 0 0"></h3>
+<div id="r-recs" style="display: flex; flex-direction: column; gap: 14px; margin-top: 20px"></div>
+<div class="card" style="margin-top: 28px; border-radius: 16px; padding: 28px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 300px"><div style="font-weight: 700; font-size: 19px">Want this built for you?</div><div style="color: #3F4651; margin-top: 4px; line-height: 1.5">Book a free 20-minute call, or call <a href="tel:+16787086510">(678) 708-6510</a>. We'll already have your answers.</div></div>
+<a class="btn" href="/#book" style="background: #1F5FBF; color: #FFFFFF">Book my free call →</a>
+</div>
+<p style="font-size: 13px; color: #5B6472; margin: 18px 0 0">Thanks — we've received your answers and will follow up by email.</p>
+</section>
+</main>
+</div>
+<form name="readiness-quiz" data-netlify="true" netlify-honeypot="company_url" hidden>
+<input name="name"><input name="business"><input name="email"><input name="phone"><input name="consent">
+<input name="type"><input name="team"><input name="calls"><input name="missed"><input name="speed"><input name="tasks"><input name="tools">
+<input name="score"><input name="plan"><input name="company_url">
+</form>
+<script>
+(function () {
+  var A = '#1F5FBF';
+  var Q = [
+    { id: 'type', text: 'What kind of business do you run?', hint: 'Pick the closest match.', opts: ['Home services', 'Restaurant / food', 'Healthcare / med spa / dental', 'Real estate', 'Beauty / salon / wellness', 'Legal / professional services', 'Auto services', 'Retail / e-commerce', 'Something else'] },
+    { id: 'team', text: 'How big is your team?', hint: 'Including you.', opts: ['Just me', '2–5 people', '6–15 people', '16–50 people', '50+'] },
+    { id: 'calls', text: 'How many calls come in each week?', hint: 'A rough guess is fine.', opts: ['Under 20', '20–50', '50–150', '150+'] },
+    { id: 'missed', text: 'What happens to calls nobody can answer?', hint: 'Be honest — nobody sees this but us.', opts: ['They go to voicemail', 'We call back the same day', 'We call back the next day or later', 'Honestly, some get missed'] },
+    { id: 'speed', text: 'How fast do new leads hear back from you?', hint: 'Web forms, DMs and emails count too.', opts: ['Within 5 minutes', 'Within an hour', 'Same day', 'Next day or later'] },
+    { id: 'tasks', multi: true, text: 'What eats the most time each week?', hint: 'Choose all that apply.', opts: ['Scheduling and rescheduling', 'Answering the same questions', 'Following up with leads', 'Data entry and paperwork', 'Quotes and invoices', 'Asking for reviews'] },
+    { id: 'tools', multi: true, text: 'Which tools do you already use?', hint: 'Choose all that apply.', opts: ['Google or Outlook calendar', 'A CRM', 'Booking software', 'QuickBooks or invoicing', 'None of these yet'] }
+  ];
+  var n = Q.length, step = -1, a = {};
+  var $ = function (id) { return document.getElementById(id); };
+  function show(id) { ['s-intro', 's-q', 's-contact', 's-result'].forEach(function (s) { $(s).hidden = s !== id; }); window.scrollTo(0, 0); }
+  function go(k) {
+    step = k;
+    if (step < 0) return show('s-intro');
+    if (step >= n) { show('s-contact'); $('s-contact').querySelector('h2').focus(); return; }
+    var q = Q[step];
+    show('s-q');
+    $('q-num').textContent = 'Question ' + (step + 1) + ' of ' + n;
+    var pct = Math.round(step / n * 100); $('q-pct').textContent = pct + '%'; $('q-bar').style.width = pct + '%';
+    $('q-text').textContent = q.text; $('q-hint').textContent = q.hint;
+    $('b-next').hidden = !q.multi;
+    var box = $('q-opts'); box.innerHTML = '';
+    q.opts.forEach(function (o) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'opt'; b.textContent = o;
+      var sel = q.multi ? (a[q.id] || []).indexOf(o) >= 0 : a[q.id] === o;
+      b.classList.toggle('on', sel); b.setAttribute('aria-pressed', sel);
+      b.addEventListener('click', function () {
+        if (q.multi) {
+          var cur = a[q.id] || []; var i = cur.indexOf(o);
+          if (i >= 0) cur.splice(i, 1); else cur.push(o);
+          a[q.id] = cur; b.classList.toggle('on', i < 0); b.setAttribute('aria-pressed', i < 0);
+        } else { a[q.id] = o; go(step + 1); }
+      });
+      box.appendChild(b);
+    });
+    $('q-text').focus();
+  }
+  $('b-start').addEventListener('click', function () { go(0); });
+  $('b-next').addEventListener('click', function () { go(step + 1); });
+  $('b-back').addEventListener('click', function () { go(step - 1); });
+  $('b-back2').addEventListener('click', function () { go(n - 1); });
+
+  function plan(name, biz) {
+    var tasks = a.tasks || [], score = 40;
+    if (['They go to voicemail', 'We call back the next day or later', 'Honestly, some get missed'].indexOf(a.missed) >= 0) score += 15;
+    if (['Same day', 'Next day or later'].indexOf(a.speed) >= 0) score += 15;
+    score += Math.min(tasks.length, 4) * 5;
+    if ((a.tools || []).some(function (t) { return t !== 'None of these yet'; })) score += 10;
+    score = Math.min(score, 97);
+    var pool = [];
+    if (a.missed && a.missed !== 'We call back the same day') pool.push(['An AI receptionist that answers every call', 'Calls are slipping to voicemail or callbacks today. An AI receptionist picks up 24/7, answers common questions and books straight onto your calendar.']);
+    if (['Same day', 'Next day or later', 'Within an hour'].indexOf(a.speed) >= 0) pool.push(['Instant replies to every new lead', 'Leads wait ' + String(a.speed).toLowerCase() + ' for a reply now. An AI agent can respond in under a minute, ask your qualifying questions and hand you the warm ones.']);
+    var map = {
+      'Scheduling and rescheduling': ['Booking that runs itself', 'Customers book, reschedule and get reminders by text without anyone on your team touching the calendar.'],
+      'Following up with leads': ['Automatic follow-up sequences', 'Every quote and inquiry gets timed follow-ups by text and email until the customer books or says no.'],
+      'Answering the same questions': ['An agent that handles your FAQs', 'Hours, pricing ranges, service areas and policies answered instantly by phone, chat and text.'],
+      'Data entry and paperwork': ['Paperwork that fills itself in', 'Details from calls, forms and emails flow into your systems automatically instead of being retyped.'],
+      'Quotes and invoices': ['Faster quotes and invoices', 'Draft quotes from a short intake and send invoices automatically when a job is marked done.'],
+      'Asking for reviews': ['Review requests on autopilot', 'Happy customers get a text with your Google review link at the right moment, so reviews build every week.']
+    };
+    Object.keys(map).forEach(function (k) { if (tasks.indexOf(k) >= 0) pool.push(map[k]); });
+    pool.push(['An AI audit of your workflows', 'A short audit maps where your team’s hours go and ranks what to automate first by return.']);
+    var first = (name || '').trim().split(' ')[0];
+    return {
+      score: score, recs: pool.slice(0, 3),
+      verdict: score >= 70 ? (first ? first + ', you’re a strong fit for AI.' : 'You’re a strong fit for AI.') : 'You have some quick wins waiting.',
+      sub: score >= 70 ? 'Your answers show work that AI handles well today: calls, follow-ups and repetitive tasks.' : 'A couple of targeted automations would free up real time without changing how you work.',
+      h3: '3 things AI can take off ' + (biz ? biz + '’s' : 'your') + ' plate'
+    };
+  }
+
+  $('f-contact').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target;
+    var ok = f.name.value.trim() && f.business.value.trim() && /\S+@\S+\.\S+/.test(f.email.value) && f.consent.checked;
+    $('c-err').hidden = !!ok; if (!ok) return;
+    var p = plan(f.name.value, f.business.value.trim());
+    var data = {
+      'form-name': 'readiness-quiz', name: f.name.value, business: f.business.value, email: f.email.value, phone: f.phone.value, consent: 'yes',
+      type: a.type || '', team: a.team || '', calls: a.calls || '', missed: a.missed || '', speed: a.speed || '',
+      tasks: (a.tasks || []).join('; '), tools: (a.tools || []).join('; '), score: p.score, plan: p.recs.map(function (r) { return r[0]; }).join('; ')
+    };
+    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() }).catch(function () {});
+    $('ring').style.background = 'conic-gradient(' + A + ' ' + Math.round(p.score * 3.6) + 'deg, #24324A 0deg)';
+    $('r-score').textContent = p.score; $('r-verdict').textContent = p.verdict; $('r-sub').textContent = p.sub; $('r-h3').textContent = p.h3;
+    $('r-recs').innerHTML = '';
+    p.recs.forEach(function (r, i) {
+      var d = document.createElement('div');
+      d.style.cssText = 'background:#FFFFFF;border:1px solid #DCE3EE;border-radius:16px;padding:24px 26px;display:flex;gap:18px';
+      d.innerHTML = '<div style="flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:#E8F0FB;color:' + A + ';font-weight:700;display:flex;align-items:center;justify-content:center">' + (i + 1) + '</div><div><div style="font-weight:700;font-size:18px"></div><p style="margin:6px 0 0;color:#3F4651;line-height:1.6"></p></div>';
+      d.querySelector('div > div > div').textContent = r[0]; d.querySelector('p').textContent = r[1];
+      $('r-recs').appendChild(d);
+    });
+    show('s-result'); $('r-verdict').focus();
+  });
+})();
+
+</script>
+</body>
+</html>
