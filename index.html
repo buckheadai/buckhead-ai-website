@@ -141,7 +141,7 @@ details{overflow:hidden}
 <h2 class="h2" style="margin-top: 14px">Hear what your business sounds like at <em style="color: #7FB2F0">2am</em>.</h2>
 <p style="font-size: 18px; line-height: 1.6; color: #C5CEDB; margin: 22px 0 0; max-width: 480px">Pick your industry and hear an AI receptionist handle a call for a business like yours — or try it live yourself.</p>
 <div style="font-size: 14px; font-weight: 600; color: #9AA6B8; margin-top: 32px">Your industry</div>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px" id="ind-chips"><button type="button" class="chip on" data-ind="hvac">HVAC</button><button type="button" class="chip" data-ind="rest">Restaurant</button><button type="button" class="chip" data-ind="re">Real estate</button><button type="button" class="chip" data-ind="spa">Med spa</button><button type="button" class="chip" data-ind="law">Law firm</button></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px" id="ind-chips"><button type="button" class="chip on" data-ind="hvac">HVAC</button><button type="button" class="chip" data-ind="roofing">Roofing</button><button type="button" class="chip" data-ind="spa">Med spa</button><button type="button" class="chip" data-ind="re">Real estate</button></div>
 </div>
 <div style="flex: 1 1 380px; background: #131C2E; border: 1px solid #24324A; border-radius: 20px; overflow: hidden">
 <div style="display: flex; border-bottom: 1px solid #24324A" role="tablist">
@@ -156,6 +156,7 @@ details{overflow:hidden}
 <div style="display: flex; justify-content: space-between; color: #9AA6B8; font-size: 13px; margin-top: 6px"><span id="t-cur">0:00</span><span id="t-dur">--:--</span></div></div>
 </div>
 <audio id="audio" preload="none"></audio>
+<div style="color: #9AA6B8; font-size: 12px; margin: 14px 0 8px">Recorded call with our AI receptionist for a demo business. The caller is also an AI voice. Pauses trimmed.</div>
 </div>
 <div id="pane-live" style="padding: 28px; text-align: center; display: none">
 <button type="button" id="live-btn" aria-label="Start live demo" class="round" style="width: 76px; height: 76px"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"></path></svg></button>
@@ -165,6 +166,7 @@ details{overflow:hidden}
 <div style="border-top: 1px solid #24324A; padding: 20px 24px; font-size: 14px; line-height: 1.55" aria-live="polite">
 <div style="color: #7FB2F0; font-weight: 700; font-size: 12px; letter-spacing: .1em; text-transform: uppercase">Transcript</div>
 <div id="transcript"></div>
+<div id="tr-more" style="color: #9AA6B8; font-size: 12px; margin-top: 6px">First few lines shown. Press play to hear the full call.</div>
 </div>
 </div>
 </div>
@@ -300,12 +302,17 @@ details{overflow:hidden}
 <script>
 // ===== Settings: fill these in once the Vapi account is set up =====
 var VAPI_PUBLIC_KEY = '';            // Vapi dashboard > API Keys > Public key (safe to put in a web page)
-var VAPI_ASSISTANTS = { hvac: '', rest: '', re: '', spa: '', law: '' }; // assistant IDs, one per industry
+var VAPI_ASSISTANTS = { // demo assistant IDs in Vapi, one per industry
+  hvac: '5f87bffe-7570-4a1b-9ae6-8dd98560db9e',    // Demo - HVAC (Summit Air)
+  roofing: 'da026f1e-c69f-4134-8bce-37eb1488e1ed', // Demo - Roofing (Ironridge)
+  spa: '5f205e87-a804-43f0-bcd6-8177a58d91dd',     // Demo - Med Spa (Willow & Pine)
+  re: '7a49669d-3ca5-4a77-898b-569a57e0339f'       // Demo - Real Estate (Harper Group)
+};
 var LIVE_LIMIT_PER_VISITOR = 2;      // live demos allowed per browser
 var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each assistant in Vapi
 // ====================================================================
 (function () {
-  var DEMO = {"hvac": {"name": "HVAC", "lines": [["AI", "Thanks for calling \u2014 you've reached the after-hours line. Is this an emergency, or would you like to book a visit?"], ["Caller", "My AC just quit and it's 92 degrees in here."], ["AI", "I'm sorry \u2014 that's miserable in this heat. I can get a technician out today. Can I get your address and the best number to reach you?"]]}, "rest": {"name": "Restaurant", "lines": [["AI", "Hi, thanks for calling! I can book a table, check our hours or take a catering request."], ["Caller", "Do you have a table for six tonight around 8?"], ["AI", "We do! I have a table for six at 8:15. Can I put that under your name?"]]}, "re": {"name": "Real estate", "lines": [["AI", "Thanks for calling the team. Are you looking to buy, sell or rent?"], ["Caller", "I saw one of your listings online \u2014 is it still available?"], ["AI", "It is. I can set up a showing \u2014 would tomorrow at 5 or Saturday morning work better?"]]}, "spa": {"name": "Med spa", "lines": [["AI", "Thanks for calling the spa! Would you like to book a treatment or ask about one?"], ["Caller", "How much is Botox, and do you have anything Saturday?"], ["AI", "Pricing depends on the area treated, and a provider confirms it at your visit. I have Saturday at 11 or 2 \u2014 want one of those?"]]}, "law": {"name": "Law firm", "lines": [["AI", "Thank you for calling the firm. I can take a few details and get you on an attorney's calendar."], ["Caller", "I was in a car accident last week and need to talk to someone."], ["AI", "I'm sorry that happened. I'll ask a few quick questions, then book you a free consultation with an attorney this week."]]}};
+  var DEMO = {"hvac": {"name": "HVAC · Summit Air (demo)", "lines": [["AI", "Summit Air Heating and Cooling, this is Marcus. What's going on with your system today?"], ["Caller", "Hey, yeah, my heat just stopped working. It's blowing cold air."], ["AI", "I'm sorry to hear that. Is anyone in your home elderly, an infant or medically vulnerable? And do you know what the current temperature is outside?"], ["Caller", "Yeah, it's about 30 degrees outside, and my mom is staying with me. She's 78."]]}, "roofing": {"name": "Roofing · Ironridge (demo)", "lines": [["AI", "Thanks for calling Ironridge Roofing. This is Jake. How can I help?"], ["Caller", "Hi. We had that hailstorm come through last night, and I think it messed up my roof."], ["AI", "I'm sorry to hear that. We've been getting a lot of calls about that storm. Is any water coming inside your home right now?"], ["Caller", "I'm not sure. I see some shingles in the yard, but nothing's leaking inside yet. Do you guys work with insurance? I've got State Farm."]]}, "spa": {"name": "Med spa · Willow & Pine (demo)", "lines": [["AI", "Thanks for calling Willow & Pine Aesthetics, this is Ava. How can I help you today?"], ["Caller", "Hi. Um, I was wondering if you do Botox? I've never had it before."], ["AI", "Yes, we do offer Botox. If you're new to it, we always start with a free 15-minute consultation where you can meet with one of our licensed providers, ask questions, and discuss your goals. Would you like to schedule a consultation?"], ["Caller", "Okay. How much does it usually cost?"]]}, "re": {"name": "Real estate · Harper Group (demo)", "lines": [["AI", "Hi, thanks for calling the Harper Group. This is Sophie. Are you calling about one of our listings?"], ["Caller", "Hi, yeah. I drove past the house on Maple Ridge and saw your sign. Is it still available?"], ["AI", "Yes, 412 Maple Ridge Drive in Smyrna is still available. Are you interested in scheduling a showing? Or do you have any questions about the home?"], ["Caller", "Yeah, a couple quick questions. How many bedrooms is it? Does it have a basement?"]]}};
   var ROI = {"service": {"short": "home services", "miss": 0.3, "conv": 0.65, "calls": 80, "ticket": 350}, "restaurant": {"short": "restaurants", "miss": 0.25, "conv": 0.5, "calls": 200, "ticket": 75}, "medical": {"short": "healthcare and med spas", "miss": 0.28, "conv": 0.7, "calls": 150, "ticket": 300}, "realestate": {"short": "real estate", "miss": 0.22, "conv": 0.55, "calls": 60, "ticket": 2500}, "beauty": {"short": "beauty and wellness", "miss": 0.32, "conv": 0.6, "calls": 120, "ticket": 120}, "legal": {"short": "legal and professional services", "miss": 0.2, "conv": 0.75, "calls": 60, "ticket": 1500}, "auto": {"short": "auto services", "miss": 0.28, "conv": 0.6, "calls": 100, "ticket": 400}, "retail": {"short": "retail", "miss": 0.18, "conv": 0.45, "calls": 150, "ticket": 80}};
   var $ = function (id) { return document.getElementById(id); };
   var fmt = function (n) { return Math.round(n).toLocaleString('en-US'); };
@@ -325,7 +332,7 @@ var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each 
     $('ind-name').textContent = DEMO[k].name;
     audio.pause(); audio.removeAttribute('src'); audio.load(); setPlaying(false);
     $('bar').style.width = '0%'; $('t-cur').textContent = '0:00'; $('t-dur').textContent = '--:--';
-    showTranscript(DEMO[k].lines);
+    showTranscript(DEMO[k].lines); $('tr-more').style.display = '';
   }
   function setMode(m) {
     mode = m;
@@ -337,7 +344,7 @@ var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each 
   document.querySelectorAll('.chip').forEach(function (c) { c.addEventListener('click', function () { setInd(c.dataset.ind); }); });
   document.querySelectorAll('.tab').forEach(function (t) { t.addEventListener('click', function () { setMode(t.dataset.mode); }); });
 
-  // ---------- sample call player (files go in /audio/hvac.mp3, /audio/rest.mp3, ...) ----------
+  // ---------- sample call player (files in /audio/hvac.mp3, /audio/roofing.mp3, /audio/spa.mp3, /audio/re.mp3) ----------
   function mmss(t) { t = Math.floor(t || 0); return Math.floor(t / 60) + ':' + ('0' + (t % 60)).slice(-2); }
   function setPlaying(p) { $('ic-play').style.display = p ? 'none' : ''; $('ic-pause').style.display = p ? '' : 'none'; }
   $('play').addEventListener('click', function () {
@@ -381,7 +388,7 @@ var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each 
       if (!vapi) {
         vapi = new Vapi(VAPI_PUBLIC_KEY);
         var lines = [];
-        vapi.on('call-start', function () { inCall = true; lines = []; showTranscript([]); $('live-btn').disabled = false; $('live-title').textContent = 'Live — tap to hang up'; $('live-note').textContent = 'Talk like a real customer would.'; });
+        vapi.on('call-start', function () { inCall = true; lines = []; showTranscript([]); $('tr-more').style.display = 'none'; $('live-btn').disabled = false; $('live-title').textContent = 'Live — tap to hang up'; $('live-note').textContent = 'Talk like a real customer would.'; });
         vapi.on('message', function (m) {
           if (m.type === 'transcript' && m.transcriptType === 'final') { lines.push([m.role === 'assistant' ? 'AI' : 'You', m.transcript]); showTranscript(lines.slice(-6)); }
         });
