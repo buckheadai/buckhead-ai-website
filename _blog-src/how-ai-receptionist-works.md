@@ -2,7 +2,7 @@
 title: What Actually Happens When an AI Receptionist Answers Your Business Phone
 slug: how-ai-receptionist-works
 description: A step-by-step walkthrough of an AI receptionist call, from the first ring to the booked appointment, plus what it takes to set one up.
-date: 2027-01-12
+date: 2027-01-05
 niche: All small businesses
 ---
 

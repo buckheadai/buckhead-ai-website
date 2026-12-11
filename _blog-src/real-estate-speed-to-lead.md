@@ -2,7 +2,7 @@
 title: Speed to Lead: Why Real Estate Teams Lose Buyers After 9pm (and How to Fix It)
 slug: real-estate-speed-to-lead
 description: Buyer and seller leads often come in at night, when agents are off. Here's how an AI assistant responds in seconds, qualifies the lead and books the appointment.
-date: 2027-01-05
+date: 2026-12-22
 niche: Real estate
 ---
 

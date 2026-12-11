@@ -2,7 +2,7 @@
 title: The Most Expensive Call a Med Spa Gets Is the One Nobody Answers
 slug: med-spa-missed-calls
 description: Why missed calls quietly cost med spas new clients, when they happen, and how an AI receptionist books consults around the clock.
-date: 2026-12-15
+date: 2026-12-11
 niche: Med spas
 ---
 

@@ -2,7 +2,7 @@
 title: The 9pm "My Heat Just Went Out" Call: How HVAC Companies Can Stop Losing After-Hours Jobs
 slug: hvac-after-hours-calls
 description: After-hours HVAC calls are some of the most valuable calls a contractor gets. Here's why they get lost and how an AI receptionist answers, triages and books them.
-date: 2026-12-22
+date: 2026-12-15
 niche: HVAC
 ---
 
