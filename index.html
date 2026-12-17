@@ -170,6 +170,7 @@ details{overflow:hidden}
 <div class="eyebrow" style="color: #7FB2F0">Live demo</div>
 <h2 class="h2" style="margin-top: 14px">Hear what your business sounds like at <em style="color: #7FB2F0">2am</em>.</h2>
 <p style="font-size: 18px; line-height: 1.6; color: #C5CEDB; margin: 22px 0 0; max-width: 480px">Your AI Receptionist is usually the first hire. Pick your industry and hear it handle a call for a business like yours, or talk to it live yourself.</p>
+<p style="font-size: 16px; color: #C5CEDB; margin: 16px 0 0"><a href="/demo?src=home" style="color: #7FB2F0; font-weight: 700">Want one trained on your business? Get a free custom demo →</a></p>
 <div style="font-size: 14px; font-weight: 600; color: #9AA6B8; margin-top: 32px">Your industry</div>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px" id="ind-chips"><button type="button" class="chip on" data-ind="hvac">HVAC</button><button type="button" class="chip" data-ind="roofing">Roofing</button><button type="button" class="chip" data-ind="spa">Med spa</button><button type="button" class="chip" data-ind="re">Real estate</button></div>
 </div>
@@ -403,7 +404,7 @@ var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each 
     $('live-btn').disabled = !inCall && (!ready || left <= 0);
     if (inCall) return;
     if (!ready) { $('live-title').textContent = 'Live demo coming soon'; $('live-note').textContent = 'Hear the sample call in the meantime.'; }
-    else if (left <= 0) { $('live-title').textContent = 'You’ve used your live demos'; $('live-note').innerHTML = 'Want more? <a href="#book" style="color:#7FB2F0">Book a free call</a> and we’ll build one for your business.'; }
+    else if (left <= 0) { $('live-title').textContent = 'You’ve used your live demos'; $('live-note').innerHTML = 'Want more? <a href="/demo?src=home-limit" style="color:#7FB2F0">Get a free demo trained on your business</a>.'; }
     else { $('live-title').textContent = 'Tap to talk to the AI'; $('live-note').textContent = 'Uses your microphone · 2-minute limit · ' + left + ' of ' + LIVE_LIMIT_PER_VISITOR + ' demos left'; }
   }
   function endCall() {
