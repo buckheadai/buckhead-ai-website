@@ -1,0 +1,17 @@
+{
+  "active": true,
+  "created": "2026-12-16",
+  "owner_first_name": "Cyril",
+  "agent_name": "Maya",
+  "business_name": "TEST Demo Co (ignore)",
+  "industry": "plumbing",
+  "city": "",
+  "services": "drain cleaning, water heater repair, leak repair",
+  "hours": "Monday to Friday 7am to 6pm",
+  "after_hours": "emergencies go to the on-call plumber; for anything else take a message and the team calls back the next business day",
+  "booking_rule": "book the job straight onto the calendar",
+  "urgent_rule": "burst pipe or flooding: flag it urgent and text Cyril right away, and tell the caller someone will call back shortly",
+  "never_say": "no prices unless listed here",
+  "faq": "We handle drain cleaning, water heater repair and leak repair. Office hours are Monday to Friday 7am to 6pm, with an on-call plumber for after-hours emergencies.",
+  "sample_summary": "New call for TEST Demo Co: Brian Hall, (404) 555-0142. Water heater not producing hot water since this morning. Booked for Thursday 10am. Not urgent."
+}
