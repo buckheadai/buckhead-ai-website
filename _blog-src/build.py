@@ -86,8 +86,8 @@ cards="".join(f"""<article class="card"><a href="/blog/{p['slug']}.html"><p clas
 idx=f"""<main class="wrap" style="padding-top: 64px; padding-bottom: 96px">
 <p class="eyebrow" style="color:#1F5FBF;margin:0">Blog</p>
 <h1 class="h2" style="margin:10px 0 14px">Practical AI for small businesses</h1>
-<p style="color:#3F4651;font-size:18px;max-width:640px;margin:0 0 36px">Straight answers on AI receptionists, missed calls and lead follow-up for med spas, home services, real estate teams and other local businesses.</p>
+<p style="color:#3F4651;font-size:18px;max-width:640px;margin:0 0 36px">Straight answers on putting AI to work for med spas, home services, real estate teams and other local businesses: calls, leads, follow-up, reviews and the busywork in between.</p>
 <div class="grid">{cards}</div>
 </main>"""
-open(f"{SITE}/blog/index.html","w").write(page("Blog | Buckhead AI","Practical guides on AI receptionists, missed calls and lead follow-up for small businesses.","https://buckheadai.co/blog",idx,{"@context":"https://schema.org","@type":"Blog","name":"Buckhead AI Blog","url":"https://buckheadai.co/blog"},"website"))
+open(f"{SITE}/blog/index.html","w").write(page("Blog | Buckhead AI","Practical guides on putting AI to work in small businesses: missed calls, lead follow-up, reviews and the busywork in between.","https://buckheadai.co/blog",idx,{"@context":"https://schema.org","@type":"Blog","name":"Buckhead AI Blog","url":"https://buckheadai.co/blog"},"website"))
 print("built", [p["slug"] for p in posts], "listed:", [p["slug"] for p in live])
