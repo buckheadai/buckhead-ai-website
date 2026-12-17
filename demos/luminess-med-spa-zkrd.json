@@ -1,0 +1,17 @@
+{
+  "active": true,
+  "created": "2026-12-17",
+  "owner_first_name": "Irene",
+  "agent_name": "Ava",
+  "business_name": "Luminess Med Spa",
+  "industry": "med spa",
+  "city": "Jacksonville, FL",
+  "services": "CoolPeel CO2 resurfacing, chemical peels, microneedling, facials, LED light therapy, waxing, RF microneedling, XERF skin tightening, laser hair removal, massage, wellness programs, Botox and fillers, the Luminess Luxe Membership",
+  "hours": "the team will confirm current hours when they call back",
+  "faq": "Luminess is at 7540 Gate Parkway, Unit 109 in Jacksonville. A complimentary skin assessment or wellness consult is offered with no obligation. Financing is available through Cherry and CareCredit, and booking is online too.",
+  "sample_summary": "New call for Luminess: Nicole Grant, (904) 555-0139. Wants the complimentary skin assessment and asked about CoolPeel. Called Sunday.",
+  "after_hours": "take a message with the caller's name, number and what treatment they're interested in, and the team calls back the next business day",
+  "booking_rule": "collect the caller's name, number and the treatment they want, and offer to have the team confirm a time, or point them to online booking on the website",
+  "urgent_rule": "if a caller describes a reaction or complication after a treatment, flag it urgent, tell them someone will call back shortly, and if it sounds severe tell them to call 911 or go to the nearest ER",
+  "never_say": "no prices unless listed here; no medical advice or dosing; never promise results"
+}
