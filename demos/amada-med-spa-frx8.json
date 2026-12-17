@@ -1,0 +1,17 @@
+{
+  "active": true,
+  "created": "2026-12-17",
+  "owner_first_name": "",
+  "agent_name": "Nora",
+  "business_name": "Amada Med Spa",
+  "industry": "med spa",
+  "city": "Marietta (East Cobb), GA",
+  "services": "med spa and aesthetic treatments; the team confirms specific services when they call back",
+  "hours": "Monday to Saturday 10am to 6pm, closed Sunday",
+  "faq": "Appointments can be booked online through GlossGenius. The spa is closed on Sundays.",
+  "sample_summary": "New call for Amada Med Spa: Rachel Kim, (770) 555-0145. Wants to book a facial for next Saturday and asked about gift cards. Called Sunday afternoon.",
+  "after_hours": "take a message with the caller's name, number and what treatment they're interested in, and the team calls back the next business day",
+  "booking_rule": "collect the caller's name, number and the treatment they want, and offer to have the team confirm a time, or point them to online booking on the website",
+  "urgent_rule": "if a caller describes a reaction or complication after a treatment, flag it urgent, tell them someone will call back shortly, and if it sounds severe tell them to call 911 or go to the nearest ER",
+  "never_say": "no prices unless listed here; no medical advice or dosing; never promise results"
+}
