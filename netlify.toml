@@ -12,3 +12,19 @@
   from = "/fit-check"
   to = "/quiz"
   status = 301
+
+[[redirects]]
+  from = "/d/:slug"
+  to = "/d/index.html"
+  status = 200
+
+[[headers]]
+  for = "/d/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/demos/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-cache"

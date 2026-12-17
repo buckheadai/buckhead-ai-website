@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PPDL42P7N1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PPDL42P7N1');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your AI Receptionist Demo | Buckhead AI</title>
+<meta name="description" content="A private AI receptionist demo built by Buckhead AI.">
+<meta name="robots" content="noindex">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1220">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Buckhead AI | AI Agents for Small Businesses">
+<meta property="og:description" content="AI agents that answer calls, reply to leads in seconds, follow up, collect reviews and handle busywork, built and run for you.">
+<meta property="og:image" content="https://buckheadai.co/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F7FB}
+a{color:#1F5FBF}a:hover{color:#174A96}
+.serif{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:0;background:#1F5FBF;color:#FFFFFF}
+.btn:hover{filter:brightness(.93)}
+.card{background:#FFFFFF;border:1px solid #DCE3EE;border-radius:24px}
+.fl{display:block;font-weight:600;font-size:15px;margin-top:20px}
+.hint{display:block;font-weight:400;font-size:14px;color:#5B6472;margin-top:2px}
+.fld{display:block;width:100%;box-sizing:border-box;min-height:50px;margin-top:8px;padding:0 14px;border:1px solid #C9D3E2;border-radius:10px;font:inherit;font-size:16px;color:#0B1220;background:#FFFFFF}
+textarea.fld{padding-top:12px;min-height:92px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 18px}
+:focus-visible{outline:3px solid #7FB2F0;outline-offset:2px}
+</style>
+<style>
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.sec{margin-top:28px}
+.talk{display:flex;flex-direction:column;align-items:center;gap:14px;background:#0B1220;color:#FFFFFF;border-radius:24px;padding:40px 24px;text-align:center}
+.mic{width:96px;height:96px;border-radius:50%;border:0;background:#1F5FBF;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 rgba(31,95,191,.6)}
+.mic:disabled{opacity:.5;cursor:not-allowed}
+.mic.live{background:#D92D20;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,45,32,.5)}70%{box-shadow:0 0 0 22px rgba(217,45,32,0)}100%{box-shadow:0 0 0 0 rgba(217,45,32,0)}}
+#tr{width:100%;max-width:560px;text-align:left;font-size:15px;line-height:1.5;color:#E6ECF5}
+#tr p{margin:8px 0 0}#tr b{color:#7FB2F0}
+.try{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.try span{border:1px solid #3A4A66;border-radius:999px;padding:6px 14px;font-size:13px;color:#C5CEDB}
+.sms{background:#E9EEF5;border-radius:18px 18px 18px 4px;padding:14px 16px;font-size:15px;line-height:1.5;max-width:440px}
+details{border-top:1px solid #E6EBF3;padding:16px 0}details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:700;list-style:none}summary::after{content:"+";float:right;color:#1F5FBF}details[open] summary::after{content:"–"}
+details p{color:#3F4651;line-height:1.6;margin:10px 0 0}
+.offer{background:#FFFFFF;border:2px solid #1F5FBF;border-radius:24px;padding:32px}
+</style>
+</head>
+<body>
+<div style="font-family: Manrope, system-ui, sans-serif; color: #0B1220; background: #F4F7FB; min-height: 100vh">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E6EBF3">
+<div style="max-width: 1180px; margin: 0 auto; padding: 0 32px; min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0B1220"><svg width="34" height="30" viewBox="0 0 600 520" aria-hidden="true"><g fill="#1F5FBF"><path d="M178 224 C98 198 50 120 66 4 C88 112 148 178 232 212 Z"></path><path d="M128 184 C104 134 102 72 120 16 C134 74 144 128 170 202 Z"></path><g transform="translate(600 0) scale(-1 1)"><path d="M178 224 C98 198 50 120 66 4 C88 112 148 178 232 212 Z"></path><path d="M128 184 C104 134 102 72 120 16 C134 74 144 128 170 202 Z"></path></g><path d="M176 208 L258 208 L260 236 Q300 258 340 236 L342 208 L424 208 Q434 208 432 220 Q422 288 364 316 L360 410 Q334 466 300 506 Q266 466 240 410 L236 316 Q178 288 168 220 Q166 208 176 208 Z"></path></g></svg><span class="serif" style="font-size: 21px; font-weight: 600">Buckhead AI</span></a>
+<span style="font-size: 14px; font-weight: 600; color: #5B6472">Private demo</span>
+</div></header>
+<main class="wrap" style="padding-top: 40px; padding-bottom: 80px">
+<div id="missing" hidden class="card" style="padding:40px 32px;text-align:center"><h1 class="serif" style="font-size:34px;margin:0">This demo link isn't active</h1><p style="color:#3F4651;line-height:1.6">It may have expired. <a href="/demo">Request a new one</a> or email <a href="mailto:cyril@buckheadai.co">cyril@buckheadai.co</a>.</p></div>
+<div id="page" hidden>
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F5FBF">Built for <span data-f="business_name"></span></div>
+<h1 class="serif" style="font-size: clamp(32px, 5vw, 48px); line-height: 1.1; margin: 12px 0 0"><span id="hi"></span>meet <em style="color:#1F5FBF" data-f="agent_name"></em>, your AI receptionist</h1>
+<p style="font-size: 17px; line-height: 1.6; color: #3F4651; margin: 14px 0 0">She's trained on <span data-f="business_name"></span>'s services and hours. Call her like a customer would. Try to trip her up.</p>
+
+<section class="sec talk">
+<button class="mic" id="mic" aria-label="Talk to your AI"><svg width="40" height="40" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg></button>
+<div class="serif" id="mic-title" style="font-size:26px">Talk to your AI</div>
+<div id="mic-note" style="color:#9AA6B8;font-size:14px">Uses your microphone · works on phone or computer</div>
+<div class="try"><span>“Can I book an appointment?”</span><span>“How much does it cost?”</span><span>“This is an emergency”</span><span>“Can I talk to a real person?”</span><span>“Are you a robot?”</span></div>
+<div id="tr" aria-live="polite"></div>
+</section>
+
+<section class="sec card" style="padding:32px">
+<h2 class="serif" style="font-size:28px;margin:0">What you get after every call</h2>
+<p style="color:#3F4651;line-height:1.6;margin:10px 0 18px">A text to you or your team, so nothing slips through:</p>
+<div class="sms" id="sms"></div>
+</section>
+
+<section class="sec card" style="padding:32px">
+<h2 class="serif" style="font-size:28px;margin:0">How it would start</h2>
+<ol style="color:#3F4651;line-height:1.7;padding-left:20px;margin:14px 0 0">
+<li>It picks up only the calls your team misses and after-hours calls, through call forwarding. You keep your number.</li>
+<li>We connect it to how you book and who gets urgent calls, then tune it with you.</li>
+<li>Live within about 48 hours. Month-to-month, so it has to earn its keep.</li>
+</ol>
+</section>
+
+<section class="sec card" style="padding:16px 32px">
+<h2 class="serif" style="font-size:28px;margin:16px 0 4px">Common questions</h2>
+<details><summary>My customers want a real person.</summary><p>They still get one. The AI only answers when your team can't, and anyone who asks for a person gets their message passed on right away. Today those callers get voicemail.</p></details>
+<details><summary>What if it says something wrong?</summary><p>It only answers from what you approve, says it's an AI if asked, and hands off when it's unsure. We read every call in the first week and fix anything within a day.</p></details>
+<details><summary>I can get an AI receptionist app for $50.</summary><p>You can, and you'd set it up, train it and fix it yourself. We build it around how your business runs, connect it to your calendar and texts, and keep tuning it. You're paying for the work getting done.</p></details>
+<details><summary>Is it expensive?</summary><p>If it books one extra job a month, it has usually paid for itself. It's month-to-month, so you're never locked in.</p></details>
+<details><summary>We're slow right now.</summary><p>That's the easiest time to set it up, so it's ready before the busy season.</p></details>
+</section>
+
+<section class="sec offer" id="start">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F5FBF">Founding client offer</div>
+<h2 class="serif" style="font-size:32px;margin:10px 0 0">$350 a month. Setup waived.</h2>
+<p style="color:#3F4651;line-height:1.6;margin:10px 0 0">The usual $800 setup is waived for our first three clients. Month-to-month, cancel anytime. All we ask is an honest review if you like it.</p>
+<form name="start-request" method="POST" data-netlify="true" netlify-honeypot="company_url" action="/start-thanks" style="margin-top:20px">
+<input type="hidden" name="form-name" value="start-request">
+<p style="display:none"><label>Leave blank <input name="company_url"></label></p>
+<input type="hidden" name="demo" id="f-demo">
+<input type="hidden" name="business" id="f-biz">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 16px">
+<label class="fl">Your name<input class="fld" name="name" required autocomplete="name"></label>
+<label class="fl">Email<input class="fld" type="email" name="email" required autocomplete="email"></label>
+<label class="fl">Cell<input class="fld" type="tel" name="phone" required autocomplete="tel"></label>
+<label class="fl">Anything it should say differently? (optional)<input class="fld" name="tweaks"></label>
+</div>
+<label style="display:flex;gap:10px;margin-top:18px;font-size:14px;color:#3F4651;line-height:1.5"><input type="checkbox" name="consent" value="yes" required style="width:20px;height:20px;flex:0 0 auto;accent-color:#1F5FBF"><span>Buckhead AI may contact me to set this up and send my first invoice. I agree to the <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>.</span></label>
+<button type="submit" class="btn" style="margin-top:20px;width:100%">Get started →</button>
+<p style="font-size:14px;color:#5B6472;margin:12px 0 0;text-align:center">Nothing is charged here. Cyril confirms details and sends your first invoice. Not ready? <a href="https://calendar.app.google/gD7fmiMYS3HJA9T5A" target="_blank" rel="noopener">Book 15 minutes</a> or reply to the email.</p>
+</form>
+</section>
+<p style="font-size:13px;color:#5B6472;margin:24px 0 0">Demo only: it can't see your real calendar yet, so the times it offers are examples. Calls in this demo may be recorded to improve it.</p>
+</div>
+</main>
+</div>
+<script>
+var VAPI_PUBLIC_KEY='130b38ac-a5b9-4f41-a2e7-91248276fc17';
+var ASSISTANT='76c8099c-c58d-42fb-bb30-24246842f6e3';
+var MAX_TRIES=3, MAX_SECONDS=180;
+var $=function(id){return document.getElementById(id)};
+var slug=(new URLSearchParams(location.search).get('b')||location.pathname.replace(/^\/d\/?/,'').replace(/\/$/,'')).toLowerCase().replace(/[^a-z0-9-]/g,'');
+var cfg=null, vapi=null, inCall=false, timer=null;
+function esc(s){var d=document.createElement('div');d.textContent=s==null?'':String(s);return d.innerHTML}
+function key(){return 'bai_demo_'+slug}
+function used(){try{return +localStorage.getItem(key())||0}catch(e){return 0}}
+function bump(){try{localStorage.setItem(key(),used()+1)}catch(e){}}
+function refresh(){ if(inCall)return; var left=MAX_TRIES-used(); $('mic').disabled=left<=0; $('mic').classList.remove('live');
+ if(left<=0){$('mic-title').textContent='You\u2019ve used your demo calls';$('mic-note').innerHTML='Want more time with it? <a href="#start" style="color:#7FB2F0">Get started</a> or <a href="https://calendar.app.google/gD7fmiMYS3HJA9T5A" style="color:#7FB2F0" target="_blank" rel="noopener">book 15 minutes</a>.';}
+ else{$('mic-title').textContent='Talk to your AI';$('mic-note').textContent='Uses your microphone \u00b7 3-minute calls \u00b7 '+left+' of '+MAX_TRIES+' left';}}
+function endCall(){inCall=false;clearTimeout(timer);try{vapi&&vapi.stop()}catch(e){}refresh()}
+function vars(){var k=['agent_name','business_name','industry','city','services','hours','after_hours','booking_rule','urgent_rule','never_say','faq'],o={};k.forEach(function(x){o[x]=cfg[x]||''});return o}
+fetch('/demos/'+slug+'.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(c){
+ if(!slug||c.active===false)throw 0; cfg=c; document.title=c.business_name+' AI receptionist demo | Buckhead AI';
+ document.querySelectorAll('[data-f]').forEach(function(el){el.textContent=c[el.getAttribute('data-f')]||''});
+ $('hi').textContent=c.owner_first_name?(c.owner_first_name+', '):'';
+ $('sms').innerHTML=esc(c.sample_summary||('New call for '+c.business_name+': Sarah Lee, (404) 555-0142. Wants an appointment, prefers Thursday afternoon. Booked request sent to the team.'));
+ $('f-demo').value=slug; $('f-biz').value=c.business_name; $('page').hidden=false; refresh();
+ try{gtag('event','demo_view',{demo:slug})}catch(e){}
+}).catch(function(){$('missing').hidden=false});
+$('mic').addEventListener('click',function(){
+ if(inCall){endCall();return} if(used()>=MAX_TRIES){refresh();return}
+ $('mic-title').textContent='Connecting\u2026';$('mic').disabled=true;
+ import('https://esm.sh/@vapi-ai/web').then(function(mod){var Vapi=mod.default||mod;
+  if(!vapi){vapi=new Vapi(VAPI_PUBLIC_KEY);var lines=[];
+   vapi.on('call-start',function(){inCall=true;lines=[];$('tr').innerHTML='';$('mic').disabled=false;$('mic').classList.add('live');$('mic-title').textContent='Live \u2014 tap to hang up';$('mic-note').textContent='Talk like a real customer would.'});
+   vapi.on('message',function(m){if(m.type==='transcript'&&m.transcriptType==='final'){lines.push([m.role==='assistant'?cfg.agent_name:'You',m.transcript]);$('tr').innerHTML=lines.slice(-6).map(function(l){return '<p><b>'+esc(l[0])+':</b> '+esc(l[1])+'</p>'}).join('')}});
+   vapi.on('call-end',endCall);
+   vapi.on('error',function(){endCall();$('mic-title').textContent='Couldn\u2019t connect';$('mic-note').textContent='Check microphone access and try again.'});}
+  bump(); try{gtag('event','demo_call',{demo:slug})}catch(e){}
+  vapi.start(ASSISTANT,{variableValues:vars()}); timer=setTimeout(endCall,MAX_SECONDS*1000);
+ }).catch(function(){$('mic-title').textContent='Couldn\u2019t load the demo';$('mic').disabled=false});
+});
+</script>
+</body>
+</html>

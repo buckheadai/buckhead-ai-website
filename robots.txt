@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /thanks
+Disallow: /demo-thanks
+Disallow: /start-thanks
+Disallow: /d/
+Disallow: /demos/
 
 Sitemap: https://buckheadai.co/sitemap.xml
