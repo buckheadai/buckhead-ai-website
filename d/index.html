@@ -72,7 +72,7 @@ details p{color:#3F4651;line-height:1.6;margin:10px 0 0}
 <div id="missing" hidden class="card" style="padding:40px 32px;text-align:center"><h1 class="serif" style="font-size:34px;margin:0">This demo link isn't active</h1><p style="color:#3F4651;line-height:1.6">It may have expired. <a href="/demo">Request a new one</a> or email <a href="mailto:cyril@buckheadai.co">cyril@buckheadai.co</a>.</p></div>
 <div id="page" hidden>
 <div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F5FBF">Built for <span data-f="business_name"></span></div>
-<h1 class="serif" style="font-size: clamp(32px, 5vw, 48px); line-height: 1.1; margin: 12px 0 0"><span id="hi"></span>meet <em style="color:#1F5FBF" data-f="agent_name"></em>, your AI receptionist</h1>
+<h1 class="serif" style="font-size: clamp(32px, 5vw, 48px); line-height: 1.1; margin: 12px 0 0"><span id="hi"></span><span id="mt">meet</span> <em style="color:#1F5FBF" data-f="agent_name"></em>, your AI receptionist</h1>
 <p style="font-size: 17px; line-height: 1.6; color: #3F4651; margin: 14px 0 0">She's trained on <span data-f="business_name"></span>'s services and hours. Call her like a customer would. Try to trip her up.</p>
 
 <section class="sec talk">
@@ -150,7 +150,7 @@ function vars(){var k=['agent_name','business_name','industry','city','services'
 fetch('/demos/'+slug+'.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(c){
  if(!slug||c.active===false)throw 0; cfg=c; document.title=c.business_name+' AI receptionist demo | Buckhead AI';
  document.querySelectorAll('[data-f]').forEach(function(el){el.textContent=c[el.getAttribute('data-f')]||''});
- $('hi').textContent=c.owner_first_name?(c.owner_first_name+', '):'';
+ $('hi').textContent=c.owner_first_name?(c.owner_first_name+', '):'';if(!c.owner_first_name)$('mt').textContent='Meet';
  $('sms').innerHTML=esc(c.sample_summary||('New call for '+c.business_name+': Sarah Lee, (404) 555-0142. Wants an appointment, prefers Thursday afternoon. Booked request sent to the team.'));
  $('f-demo').value=slug; $('f-biz').value=c.business_name; $('page').hidden=false; refresh();
  try{gtag('event','demo_view',{demo:slug})}catch(e){}

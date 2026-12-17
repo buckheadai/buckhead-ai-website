@@ -1,0 +1,17 @@
+{
+  "active": true,
+  "created": "2026-12-17",
+  "owner_first_name": "",
+  "agent_name": "Grace",
+  "business_name": "Prestige MedSpa",
+  "industry": "med spa",
+  "city": "Canton, GA (also Rome, Roswell, Jasper and Woodstock)",
+  "services": "facials, chemical peels, microneedling, fillers, Botox, Dysport, body contouring, Sculptra butt lift, vaginal rejuvenation, laser hair reduction, vein reduction, skin tightening, PRP",
+  "hours": "Monday to Friday 8am to 5pm at all locations, closed Saturday and Sunday",
+  "faq": "There are five locations: Canton, Rome, Roswell, Jasper and Woodstock, all on one phone number. Appointments can be requested online or by phone, and there's a Build a Consultation form on the website.",
+  "sample_summary": "New call for Prestige MedSpa: Tanya Brooks, (770) 555-0128. Wants laser hair removal at the Roswell location, asked about Saturday availability. Prefers a call back after 5pm.",
+  "after_hours": "take a message with the caller's name, number and what treatment they're interested in, and the team calls back the next business day",
+  "booking_rule": "collect the caller's name, number and the treatment they want, and offer to have the team confirm a time, or point them to online booking on the website",
+  "urgent_rule": "if a caller describes a reaction or complication after a treatment, flag it urgent, tell them someone will call back shortly, and if it sounds severe tell them to call 911 or go to the nearest ER",
+  "never_say": "no prices unless listed here; no medical advice or dosing; never promise results"
+}
