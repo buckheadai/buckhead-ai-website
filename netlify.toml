@@ -28,3 +28,8 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
     Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/social/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
