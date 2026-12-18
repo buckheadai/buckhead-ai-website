@@ -1,0 +1,17 @@
+{
+  "active": true,
+  "created": "2026-12-18",
+  "owner_first_name": "",
+  "agent_name": "Ava",
+  "business_name": "Elite Health HRT",
+  "industry": "hormone and IV wellness",
+  "city": "Canton and Alpharetta, GA",
+  "services": "hormone replacement therapy and IV therapy; the team confirms specific services when they call back",
+  "hours": "the team will confirm current hours when they call back",
+  "faq": "There are two clinics, one in Canton and one in Alpharetta.",
+  "sample_summary": "New call for Elite Health HRT: Jason Reed, (678) 555-0154. New patient, asking about starting HRT, prefers the Alpharetta clinic. Free after 5pm.",
+  "after_hours": "take a message with the caller's name, number and what service they're interested in, and the team calls back the next business day",
+  "booking_rule": "collect the caller's name, number, whether they're a new or returning patient, which clinic they prefer and the service they want, and offer to have the team confirm a time",
+  "urgent_rule": "if a caller describes a reaction or symptoms after a treatment, flag it urgent and say someone will call back shortly; if it sounds severe, tell them to call 911 or go to the nearest ER",
+  "never_say": "no prices unless listed here; no medical advice or dosing; never promise results"
+}
