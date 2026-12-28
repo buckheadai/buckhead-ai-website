@@ -1,0 +1,28 @@
+# Buckhead AI
+
+> Buckhead AI is an Atlanta-based AI services company that builds AI for small home-service businesses (HVAC, plumbing, roofing and similar trades), plus med spas, real estate teams and other local businesses. Main offer: AI that replies to new leads in seconds, answers calls when the owner can't, and follows up on quotes (texts on day 1, 3, 7 and 14) until the customer books. Serves clients nationwide. Founder: Cyril Abraham.
+
+## Key pages
+- [Home](https://buckheadai.co/): services, live voice demo, sample calls, how it works, FAQ
+- [Free custom demo](https://buckheadai.co/demo): request a free AI demo trained on your business, no call needed
+- [AI Fit Check quiz](https://buckheadai.co/quiz): 2-minute quiz on where AI fits in a small business
+- [Blog](https://buckheadai.co/blog): practical guides on missed calls, lead response and follow-up
+
+## Blog posts
+- [The 9pm "My Heat Just Went Out" Call: How HVAC Companies Can Stop Losing After-Hours Jobs](https://buckheadai.co/blog/hvac-after-hours-calls)
+- [The Most Expensive Call a Med Spa Gets Is the One Nobody Answers](https://buckheadai.co/blog/med-spa-missed-calls)
+- [Speed to Lead: Why Real Estate Teams Lose Buyers After 9pm (and How to Fix It)](https://buckheadai.co/blog/real-estate-speed-to-lead)
+
+## Services
+- AI receptionist: answers calls 24/7, answers common questions only from information the business approves, books appointments, routes urgent calls, sends a summary of every call
+- AI lead responder: replies to web forms, texts and ad leads within seconds
+- Quote and lead follow-up: scheduled texts on day 1, 3, 7 and 14 that stop when the customer replies
+- Custom AI automations for small businesses
+
+## What it is not
+- Not a human answering service or message-taking line: the AI answers questions, books and routes calls itself, and hands off to a person when it is unsure
+
+## Contact
+- Email: hello@buckheadai.co
+- Phone: (678) 708-6510
+- Location: Atlanta, Georgia, USA (serving clients nationwide)
