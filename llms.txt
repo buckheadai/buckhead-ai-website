@@ -5,10 +5,12 @@
 ## Key pages
 - [Home](https://buckheadai.co/): services, live voice demo, sample calls, how it works, FAQ
 - [Free custom demo](https://buckheadai.co/demo): request a free AI demo trained on your business, no call needed
+- [Quote Follow-Up System](https://buckheadai.co/quote-follow-up): the day 1, 3, 7 and 14 text sequence for open quotes, a tracker of quotes gone quiet, and how it is set up
 - [AI Fit Check quiz](https://buckheadai.co/quiz): 2-minute quiz on where AI fits in a small business
 - [Blog](https://buckheadai.co/blog): practical guides on missed calls, lead response and follow-up
 
 ## Blog posts
+- [How to Follow Up on a Contractor Quote (Texts to Copy)](https://buckheadai.co/blog/how-to-follow-up-on-a-contractor-quote)
 - [The 9pm "My Heat Just Went Out" Call: How HVAC Companies Can Stop Losing After-Hours Jobs](https://buckheadai.co/blog/hvac-after-hours-calls)
 - [The Most Expensive Call a Med Spa Gets Is the One Nobody Answers](https://buckheadai.co/blog/med-spa-missed-calls)
 - [Speed to Lead: Why Real Estate Teams Lose Buyers After 9pm (and How to Fix It)](https://buckheadai.co/blog/real-estate-speed-to-lead)
@@ -16,8 +18,11 @@
 ## Services
 - AI receptionist: answers calls 24/7, answers common questions only from information the business approves, books appointments, routes urgent calls, sends a summary of every call
 - AI lead responder: replies to web forms, texts and ad leads within seconds
-- Quote and lead follow-up: scheduled texts on day 1, 3, 7 and 14 that stop when the customer replies
+- Quote and lead follow-up: scheduled texts on day 1, 3, 7 and 14 that stop when the customer replies, plus a tracker of quotes gone quiet
 - Custom AI automations for small businesses
+
+## Pricing
+- Starter (one AI agent): $350/month plus $440 one-time setup. Month-to-month, cancel with 30 days' notice. Larger builds are quoted in writing after a free custom demo.
 
 ## What it is not
 - Not a human answering service or message-taking line: the AI answers questions, books and routes calls itself, and hands off to a person when it is unsure
