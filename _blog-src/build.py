@@ -5,6 +5,8 @@ src=open(f"{SITE}/privacy.html").read()
 lines=src.split("\n")
 head_end=src.index("</head>")
 header_block=src[src.index("<body>"):src.index("</header>")+len("</header>")].replace('<a class="navlink" href="/#faq"','<a class="navlink" href="/blog/" style="color: #3F4651; text-decoration: none">Blog</a>\n<a class="navlink" href="/#faq"',1)
+import re as _re
+header_block=_re.sub(r'<a class="btn" href="/#book"([^>]*)>Book a call</a>', r'<a class="btn" href="/demo?src=blog-nav"\1>Free custom demo</a>', header_block)
 footer_block=src[src.index("<footer"):]
 style_block=src[src.index("<style>"):src.index("</style>")+8] if "<style>" in src else ""
 fonts='<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">'
@@ -73,13 +75,15 @@ for p in live:
     htmlbody=markdown.markdown(p["md"])
     # FAQ schema
     faqs=re.findall(r"\*\*(.+?\?)\*\*\n(.+?)(?:\n\n|$)", p["md"].split("## Frequently asked questions")[-1], re.S) if "## Frequently asked questions" in p["md"] else []
-    ld=[{"@context":"https://schema.org","@type":"BlogPosting","headline":p["title"],"description":p["description"],"datePublished":p["date"],"author":{"@type":"Person","name":"Cyril Abraham"},"publisher":{"@type":"Organization","name":"Buckhead AI","logo":{"@type":"ImageObject","url":"https://buckheadai.co/logo.png"}},"mainEntityOfPage":canon,"image":"https://buckheadai.co/og-image.png"}]
+    ld=[{"@context":"https://schema.org","@type":"BlogPosting","headline":p["title"],"description":p["description"],"datePublished":p["date"],"author":{"@type":"Person","name":"Cyril Abraham","jobTitle":"Founder","worksFor":{"@type":"Organization","name":"Buckhead AI","url":"https://buckheadai.co"},"sameAs":["https://www.linkedin.com/company/buckheadai/"]},"publisher":{"@type":"Organization","name":"Buckhead AI","logo":{"@type":"ImageObject","url":"https://buckheadai.co/logo.png"}},"mainEntityOfPage":canon,"image":"https://buckheadai.co/og-image.png"}]
     if faqs: ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q.strip(),"acceptedAnswer":{"@type":"Answer","text":re.sub(r"\[(.+?)\]\(.+?\)",r"\1",a.strip())}} for q,a in faqs]})
     body=f"""<main class="wrap post" style="max-width: 760px; padding-top: 64px; padding-bottom: 96px; line-height: 1.7; font-size: 17px; color: #3F4651">
 <p class="eyebrow" style="color:#1F5FBF;margin:0"><a href="/blog/" style="text-decoration:none">Blog</a> · {html.escape(p['niche'])}</p>
 <h1>{html.escape(p['title'])}</h1>
 <p class="meta">By Cyril Abraham, Founder of Buckhead AI · {nice(p['date'])}</p>
 {htmlbody}
+<p class="meta" style="margin-top:40px;border-top:1px solid #DCE3EE;padding-top:20px"><strong>About the author:</strong> Cyril Abraham is the founder of Buckhead AI in Atlanta. He has built software for small businesses since founding Buckhead Apps in 2016, and now sets up AI that answers leads and follows up on quotes.</p>
+<div class="cta" style="background:#F4F7FB;color:#3F4651"><h2 style="color:#0B1220;margin-top:0">Related reading</h2><ul>{"".join(f'<li><a href="/blog/{q["slug"]}" style="color:#1F5FBF">{html.escape(q["title"])}</a></li>' for q in [x for x in reversed(live) if x["slug"]!=p["slug"]][:2])}<li><a href="/" style="color:#1F5FBF">How Buckhead AI helps home-service businesses answer every lead</a></li><li><a href="/demo?src=blog-related" style="color:#1F5FBF">Get a free custom demo built on your business</a></li></ul></div>
 </main>"""
     open(f"{SITE}/blog/{p['slug']}.html","w").write(page(f"{p['title']} | Buckhead AI", p["description"], canon, body, ld))
 cards="".join(f"""<article class="card"><a href="/blog/{p['slug']}.html"><p class="eyebrow" style="color:#1F5FBF;margin:0">{html.escape(p['niche'])}</p><h3>{html.escape(p['title'])}</h3><p style="color:#3F4651;margin:0">{html.escape(p['description'])}</p><p class="meta" style="margin-bottom:0">{nice(p['date'])}</p></a></article>""" for p in reversed(live))

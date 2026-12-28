@@ -53,6 +53,10 @@ As the owner, your part is a conversation about how your business works, then re
 
 Any business where the phone brings in revenue and calls get missed: med spas, HVAC and plumbing companies, roofers, real estate teams, law firms, dental offices, property managers and more.
 
+## What happens after the call
+
+Answering is only half the job. For businesses that send quotes, the follow-up is where many jobs are won or lost. A simple schedule works: day 1 to confirm the quote arrived, day 3 to answer a common question, day 7 to offer two dates, day 14 to close the loop. The same AI can send those texts automatically and stop the moment the customer replies.
+
 ## Frequently asked questions
 
 **What happens if the AI doesn't know an answer?**
@@ -66,4 +70,4 @@ Call details go to your business only. A good provider will walk you through how
 
 ## Find out where AI fits in your business
 
-Buckhead AI sets up AI receptionists and automations for small businesses, based in Atlanta and serving clients nationwide. [Take the free AI Fit Check](/quiz) or call [(678) 708-6510](tel:+16787086510).
+Buckhead AI sets up AI receptionists, lead follow-up and automations for small businesses, based in Atlanta and serving clients nationwide. [Get a free custom demo](/demo?src=blog-myths) built on your business, no call needed. Not sure where to start? [Take the free AI Fit Check](/quiz).

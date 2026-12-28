@@ -40,6 +40,17 @@ It's set up around your process, not the other way around. Some companies want e
 
 Call your business line at 9pm. Then imagine you're a homeowner with no heat and a family at home. Would you wait for a callback, or call the next company?
 
+## After the visit: follow up on the quote
+
+Answering the call is half the job. Many HVAC jobs start as a quote, especially replacements, and quotes often go quiet. A simple follow-up schedule wins back jobs that would otherwise slip:
+
+1. **Day 1:** confirm the quote arrived and ask if there are questions.
+2. **Day 3:** answer the question they didn't ask (financing, timing, warranty).
+3. **Day 7:** offer two install dates.
+4. **Day 14:** close the loop politely so the customer knows the quote is still open.
+
+Each message should add something new, not just "checking in." The same AI that answers your calls can send these texts automatically and stop the moment the customer replies.
+
 ## Frequently asked questions
 
 **Is this an answering service?**
@@ -56,4 +67,4 @@ Most HVAC setups are live in under three weeks.
 
 ## See how it would sound for your company
 
-Buckhead AI sets up AI receptionists for HVAC and home service companies, based in Atlanta and serving contractors nationwide. [Take the free AI Fit Check](/quiz), or call [(678) 708-6510](tel:+16787086510) to hear a sample HVAC call.
+Buckhead AI sets up AI that answers calls and follows up on quotes for HVAC and home service companies, based in Atlanta and serving contractors nationwide. [Get a free custom demo](/demo?src=blog-hvac) built on your company, no call needed. Not sure where to start? [Take the free AI Fit Check](/quiz).

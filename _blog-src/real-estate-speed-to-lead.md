@@ -43,6 +43,17 @@ In most cases the assistant can pass leads and notes into the tools your team al
 
 Fill out a form on one of your own listings at 9pm on a Saturday. Time how long it takes to hear back, and notice what the response says. That's the experience your online leads get.
 
+## After the first reply: follow up until they book
+
+A fast first reply matters, and so does what happens next. Many leads don't book on the first exchange. A simple schedule keeps them warm:
+
+1. **Day 1:** confirm what they're looking for and share one relevant listing or next step.
+2. **Day 3:** answer a common question (financing, timing, the area).
+3. **Day 7:** offer two times to talk or tour.
+4. **Day 14:** close the loop politely and leave the door open.
+
+Each message should add something new. The same AI assistant that replies in seconds can send these and stop the moment the lead responds.
+
 ## Frequently asked questions
 
 **Will leads know they're talking to AI?**
@@ -59,4 +70,4 @@ Most real estate team setups are live in under three weeks.
 
 ## Stop losing leads overnight
 
-Buckhead AI sets up AI assistants for real estate teams, based in Atlanta and serving teams nationwide. [Take the free AI Fit Check](/quiz), or call [(678) 708-6510](tel:+16787086510) to hear how it talks to a lead.
+Buckhead AI sets up AI assistants that reply to leads in seconds and follow up for real estate teams, based in Atlanta and serving teams nationwide. [Get a free custom demo](/demo?src=blog-realestate) built on your team, no call needed. Not sure where to start? [Take the free AI Fit Check](/quiz).

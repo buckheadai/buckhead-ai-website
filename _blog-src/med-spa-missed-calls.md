@@ -49,6 +49,17 @@ Try this tonight: call your own business line at 7pm, then again on Saturday aft
 
 You can also check your phone system's call log for missed and abandoned calls over the last month. Most owners are surprised by the number.
 
+## After the consult: follow up until they book
+
+Booking the consult is the first step. Many clients leave a consult "thinking about it." A short follow-up schedule brings more of them back:
+
+1. **Day 1:** thank them and resend the treatment plan.
+2. **Day 3:** answer a common question (downtime, aftercare, payment options).
+3. **Day 7:** offer two appointment times.
+4. **Day 14:** let them know the plan is still there when they're ready.
+
+Each message should add something useful. The same AI that answers your phone can send these texts and stop as soon as the client replies.
+
 ## Frequently asked questions
 
 **Does an AI receptionist replace my front desk?**
@@ -65,4 +76,4 @@ We usually have a med spa receptionist live in under three weeks, including trai
 
 ## Hear it for yourself
 
-Buckhead AI sets up AI receptionists for med spas, based in Atlanta and working with practices nationwide. [Take the free AI Fit Check](/quiz) to see where AI fits in your practice, or call [(678) 708-6510](tel:+16787086510) to hear a sample call.
+Buckhead AI sets up AI receptionists and follow-up for med spas, based in Atlanta and working with practices nationwide. [Get a free custom demo](/demo?src=blog-medspa) trained on your spa, no call needed. Not sure where to start? [Take the free AI Fit Check](/quiz).

@@ -45,6 +45,10 @@ For urgent calls, it follows your rules. That might mean texting the on-call tec
 
 After each call, your team gets a short summary: who called, what they needed, and what was booked or promised. No more mystery voicemails to decode.
 
+## Step 7 (optional): It follows up on quotes
+
+For businesses that send quotes, the AI can keep going after the call: a text on day 1 to confirm the quote arrived, day 3 to answer a common question, day 7 to offer two dates, and day 14 to close the loop politely. It stops as soon as the customer replies, so nobody gets nagged.
+
 ## What it takes to set one up
 
 1. **Discovery:** a conversation about how your business works and what callers usually need.
@@ -68,4 +72,4 @@ Any business where the phone brings in revenue: med spas, HVAC, plumbing, roofin
 
 ## Hear one in action
 
-Buckhead AI sets up AI receptionists for small businesses, based in Atlanta and serving clients nationwide. [Take the free AI Fit Check](/quiz), or call [(678) 708-6510](tel:+16787086510) to hear a sample call.
+Buckhead AI sets up AI receptionists and quote follow-up for small businesses, based in Atlanta and serving clients nationwide. [Get a free custom demo](/demo?src=blog-howitworks) trained on your business, no call needed, or [hear a sample call](/#demo) on our homepage.
