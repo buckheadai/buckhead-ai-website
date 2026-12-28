@@ -49,7 +49,7 @@ Answering the call is half the job. Many HVAC jobs start as a quote, especially 
 3. **Day 7:** offer two install dates.
 4. **Day 14:** close the loop politely so the customer knows the quote is still open.
 
-Each message should add something new, not just "checking in." The same AI that answers your calls can send these texts automatically and stop the moment the customer replies.
+Each message should add something new, not just "checking in." The same AI that answers your calls can send these texts automatically and stop the moment the customer replies. [See the full quote follow-up sequence and tracker](/quote-follow-up).
 
 ## Frequently asked questions
 

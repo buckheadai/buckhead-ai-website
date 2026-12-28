@@ -58,7 +58,7 @@ Booking the consult is the first step. Many clients leave a consult "thinking ab
 3. **Day 7:** offer two appointment times.
 4. **Day 14:** let them know the plan is still there when they're ready.
 
-Each message should add something useful. The same AI that answers your phone can send these texts and stop as soon as the client replies.
+Each message should add something useful. The same AI that answers your phone can send these texts and stop as soon as the client replies. [See how the follow-up sequence and tracker work](/quote-follow-up).
 
 ## Frequently asked questions
 

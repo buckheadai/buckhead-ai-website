@@ -47,7 +47,7 @@ After each call, your team gets a short summary: who called, what they needed, a
 
 ## Step 7 (optional): It follows up on quotes
 
-For businesses that send quotes, the AI can keep going after the call: a text on day 1 to confirm the quote arrived, day 3 to answer a common question, day 7 to offer two dates, and day 14 to close the loop politely. It stops as soon as the customer replies, so nobody gets nagged.
+For businesses that send quotes, the AI can keep going after the call: a text on day 1 to confirm the quote arrived, day 3 to answer a common question, day 7 to offer two dates, and day 14 to close the loop politely. It stops as soon as the customer replies, so nobody gets nagged. [See the full quote follow-up sequence and tracker](/quote-follow-up).
 
 ## What it takes to set one up
 

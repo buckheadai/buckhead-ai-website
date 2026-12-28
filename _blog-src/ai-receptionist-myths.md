@@ -55,7 +55,7 @@ Any business where the phone brings in revenue and calls get missed: med spas, H
 
 ## What happens after the call
 
-Answering is only half the job. For businesses that send quotes, the follow-up is where many jobs are won or lost. A simple schedule works: day 1 to confirm the quote arrived, day 3 to answer a common question, day 7 to offer two dates, day 14 to close the loop. The same AI can send those texts automatically and stop the moment the customer replies.
+Answering is only half the job. For businesses that send quotes, the follow-up is where many jobs are won or lost. A simple schedule works: day 1 to confirm the quote arrived, day 3 to answer a common question, day 7 to offer two dates, day 14 to close the loop. The same AI can send those texts automatically and stop the moment the customer replies. [See the full quote follow-up sequence and tracker](/quote-follow-up).
 
 ## Frequently asked questions
 

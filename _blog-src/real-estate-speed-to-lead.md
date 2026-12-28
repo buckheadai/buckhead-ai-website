@@ -52,7 +52,7 @@ A fast first reply matters, and so does what happens next. Many leads don't book
 3. **Day 7:** offer two times to talk or tour.
 4. **Day 14:** close the loop politely and leave the door open.
 
-Each message should add something new. The same AI assistant that replies in seconds can send these and stop the moment the lead responds.
+Each message should add something new. The same AI assistant that replies in seconds can send these and stop the moment the lead responds. [See how the follow-up sequence and tracker work](/quote-follow-up).
 
 ## Frequently asked questions
 

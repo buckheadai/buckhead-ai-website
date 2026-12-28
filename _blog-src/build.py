@@ -7,6 +7,7 @@ head_end=src.index("</head>")
 header_block=src[src.index("<body>"):src.index("</header>")+len("</header>")].replace('<a class="navlink" href="/#faq"','<a class="navlink" href="/blog/" style="color: #3F4651; text-decoration: none">Blog</a>\n<a class="navlink" href="/#faq"',1)
 import re as _re
 header_block=_re.sub(r'<a class="btn" href="/#book"([^>]*)>Book a call</a>', r'<a class="btn" href="/demo?src=blog-nav"\1>Free custom demo</a>', header_block)
+header_block=_re.sub(r'href="/demo\?src=[a-z-]+"', 'href="/demo?src=blog-nav"', header_block)
 footer_block=src[src.index("<footer"):]
 style_block=src[src.index("<style>"):src.index("</style>")+8] if "<style>" in src else ""
 fonts='<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">'
