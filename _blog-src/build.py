@@ -27,7 +27,7 @@ def page(title, desc, canon, body, ld, ogtype="article"):
 <html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PPDL42P7N1"></script>
+<script src="/ga-gate.js"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){{dataLayer.push(arguments);}}

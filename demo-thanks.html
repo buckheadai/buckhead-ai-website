@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PPDL42P7N1"></script>
+<script src="/ga-gate.js"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -60,7 +60,7 @@ textarea.fld{padding-top:12px;min-height:92px}
 <a class="btn" href="/" style="margin-top: 28px">Back to Buckhead AI</a>
 </div>
 </main>
-<script>try{var t=window.__baiTrack;gtag('event','generate_lead',{form:'demo-request',src:t?t.getLeadSrc():'direct',demo_type:t?t.getLeadDemoType('receptionist'):'receptionist'})}catch(e){}</script>
+<script>try{window.__baiTrack.firePendingLead()}catch(e){}</script>
 </div>
 </body>
 </html>
