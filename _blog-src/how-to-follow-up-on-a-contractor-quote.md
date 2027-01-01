@@ -1,69 +1,85 @@
 ---
-title: How to Follow Up on a Contractor Quote (Texts to Copy)
+title: How Contractors Should Follow Up on a Quote
 slug: how-to-follow-up-on-a-contractor-quote
-description: The simple day 1, 3, 7 and 14 follow-up schedule for contractor quotes, with four texts you can copy, when to stop, and how to track open quotes.
+description: A suggested follow-up schedule for plumbers and roofers, with sample messages for days 1, 3, 7 and 14 and rules for when to stop.
 date: 2026-12-28
-niche: Home services
+niche: Plumbing and roofing
 ---
 
-**Short answer:** follow up on a contractor quote by text on day 1, day 3, day 7 and day 14 after you send it. Each text should do one new job: confirm the quote arrived, answer a common question, ask if they're still deciding, then close the loop. Stop the moment the customer replies.
+**Short answer:** If you're a contractor and a customer hasn't responded to your quote, follow up with a short message the next day. A suggested schedule is day 1, day 3, day 7 and day 14 after sending the quote. Give each message a different purpose, use a channel the customer agreed to, and stop when the customer replies, declines or opts out.
 
-Most quotes don't get a "no." They get silence. The homeowner got three quotes, got busy, and nobody followed up. A short, polite schedule fixes that without sounding pushy.
+This guide is for plumbing and roofing companies that send quotes. If you're doing this by hand, a spreadsheet is enough to start.
 
-## The four texts (copy and change the brackets)
+## When should a plumber or roofer follow up after sending a quote?
 
-**Day 1: confirm it arrived.**
-"Hi [Name], it's [Your name] at [Business]. Just making sure your quote for the [job] came through OK. Happy to adjust anything. Any questions, just reply here."
+Count the day you send the quote as day 0.
 
-**Day 3: answer one question they didn't ask.**
-"Hi [Name], a lot of people ask about [financing / warranty / timing] on a [job] like this. Want me to walk you through it? Takes five minutes."
+- **Day 1:** Confirm the customer received it.
+- **Day 3:** Offer help with one question the customer may have about the work.
+- **Day 7:** Ask whether they're still deciding or need more time.
+- **Day 14:** Send a final message and stop following up.
 
-**Day 7: ask if they're still deciding.**
-"Hi [Name], are you still deciding on the [job], or did something change? If you're ready, I can hold [day] or [day] for it."
+You can adapt this schedule. A homeowner deciding on a water heater may want to act sooner because the current one has failed. A homeowner comparing roof replacement quotes may be waiting on insurance or on another person in the household. If the customer gives you a date, record it and wait until then.
 
-**Day 14: close the loop.**
-"Hi [Name], I'll close out your [job] quote for now so I'm not filling up your phone. If the timing moved, just reply and we'll pick it back up."
+## What should a quote follow-up message say?
 
-Why this works: every message gives the customer something new (a check, an answer, two dates, an easy exit). "Just checking in" gives them nothing, so it gets ignored.
+Say who you are, name the job, and ask one question that's easy to answer. The following are **sample messages** with made-up details.
 
-## When to stop
+**Day 1, plumbing sample:**
+"Hi Jordan, this is Sam at [Business]. Did you get our quote for the water heater replacement? If you have any questions about it, just reply here."
 
-- **They reply.** Any reply stops the sequence. A person takes it from there.
-- **They say no.** Mark the quote lost and don't text again.
-- **They book.** Move them to scheduling, not more follow-up.
-- **After day 14.** Four texts over two weeks is enough. If the quote is still open, it goes on a list to revisit next season, not into more texts.
+**Day 3, roofing sample:**
+"Hi Jordan, this is Sam at [Business]. One question people ask about roof replacement is what's included in cleanup. Want me to send the details of what our quote covers?"
 
-Only text people who asked you for a quote, from your business number, and honor STOP replies right away.
+**Day 7, sample for either trade:**
+"Hi Jordan, are you still thinking about the [job], or has your timing changed? Let us know if you'd like more time."
 
-## What the tracker looks like
+**Day 14, sample for either trade:**
+"Hi Jordan, I haven't heard back about the [job] quote, so I'll stop following up here. If you'd like to go ahead later, you're welcome to reply to this message."
 
-You don't need software to start. A simple sheet works, with one row per open quote:
+Avoid offering a fixed appointment unless someone on your team has confirmed the date. Don't include a discount unless the business has approved it.
 
-- Customer and job
-- Date the quote went out and the amount
-- Which text is due today (day 1, 3, 7 or 14)
-- Status: sent, replied, won or lost
+[Want to see follow-up messages written for your own quotes?](/quote-follow-up/demo?src=blog-quote-texts) Buckhead AI will email you a free custom demo.
 
-Check it every morning. The rows marked "due today" are your follow-ups. The ones that went quiet after day 14 are worth a look before the busy season.
+## Should you follow up by text or email?
 
-## Doing it by hand vs. automating it
+Use the channel the customer chose. If they sent you an email and asked you to reply there, follow up by email. If they agreed to texts when requesting the quote, text works for short questions.
 
-By hand, this takes a few minutes a day, and it's usually the first thing that slips when the schedule fills up. Automated, the texts go out on time from your number, stop on any reply, and the tracker updates itself. Either way, the schedule is the same. [See how the Quote Follow-Up System works](/quote-follow-up).
+Before sending automated texts, check that you have the customer's consent and that they can opt out easily. Rules depend on the type of message and, in some cases, the state. Buckhead AI's [terms](/terms) put responsibility for consent and messaging laws on the business using the service.
+
+## When should you stop following up on a quote?
+
+- The customer replies. Pause automated messages and have a person read the reply.
+- The customer accepts the quote. Move them to scheduling.
+- The customer says no or chose another company. Mark the quote lost.
+- The customer opts out, for example by replying STOP. Don't send further follow-ups.
+- You've sent the final message. Close the sequence instead of starting it again.
+
+For what to do when a customer comes back with a question or says the price is too high, see [what to do when a customer goes quiet after a quote](/blog/what-to-do-when-a-quote-goes-quiet).
+
+## How do you keep track of open quotes?
+
+Create one row for each quote. Include the customer's name, the job, the date and amount of the quote, the customer's preferred contact method, the next follow-up date, the person responsible, and the status. Check the list at the same time each working day.
+
+If you want to know whether your follow-up is helping, count the quotes you sent in a month and how many were accepted. Compare a few months before changing the schedule.
+
+## How can a contractor automate quote follow-up?
+
+Buckhead AI's [Quote Follow-Up System](/quote-follow-up) sends texts on day 1, 3, 7 and 14 and keeps a tracker of open quotes. The customer-facing messages are approved by you before they go live. When a customer replies, the sequence stops and the reply goes to the person you choose.
+
+Starter is $287/month plus $251 one-time setup for one AI agent. Quote follow-up counts as one agent.
 
 ## Frequently asked questions
 
-**How soon should you follow up after sending a quote?**
-The next day. A day 1 text confirms the quote arrived and gives the customer an easy way to ask a question while the job is still on their mind.
+**How many times should a contractor follow up on a quote?**
+A suggested limit is four follow-ups over 14 days, on days 1, 3, 7 and 14. Stop sooner if the customer replies, declines or opts out.
 
-**Is texting better than calling for quote follow-up?**
-For most homeowners, yes. A text can be read between other things and answered in a few seconds. Save calls for customers who ask for one.
+**What if the customer replies but doesn't make a decision?**
+Pause the automated sequence and answer their question. If they ask you to contact them again on a later date, record that date.
 
-**How many times should you follow up on a quote?**
-Four times over 14 days works for most residential jobs: day 1, 3, 7 and 14. After that, stop and revisit later.
-
-**What if the customer went with someone else?**
-Thank them, mark the quote lost, and stop. A polite exit leaves the door open for the next job.
+**What if the customer went with another contractor?**
+Thank them for letting you know, mark the quote as lost, and stop following up.
 
 ## See it on your business
 
-Buckhead AI sets up quote follow-up, lead replies and AI for home-service businesses, based in Atlanta and serving clients nationwide. [Get a free custom demo](/demo?src=blog-quote-texts) built on your trade and your quotes, no call needed.
+Buckhead AI builds and runs AI agents for plumbing and roofing companies. Atlanta-based, serving businesses across the US. [Get a free custom quote follow-up demo](/quote-follow-up/demo?src=blog-quote-texts). We'll email it to you.

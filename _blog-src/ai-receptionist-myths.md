@@ -1,73 +1,77 @@
 ---
-title: 3 Myths About AI Receptionists (and What They Actually Do)
+title: Do Plumbers and Roofers Need an AI Receptionist?
 slug: ai-receptionist-myths
-description: Will an AI receptionist sound robotic, replace your staff, or turn into a tech project? Straight answers for small business owners.
+description: How an AI receptionist handles plumbing and roofing calls, what it should pass to your team, how to test it, and what Buckhead AI charges.
 date: 2026-12-29
-niche: All small businesses
+niche: Plumbing and roofing
 ---
 
-**Short answer:** today's AI receptionists sound natural, they're built to cover the calls your team can't take rather than replace your team, and setting one up shouldn't be your job at all. Here are the three most common concerns we hear from small business owners, and what's actually true.
+**Short answer:** An AI receptionist can answer calls your plumbing or roofing team misses, collect the caller's details, and pass along approved information. It should hand off questions it can't answer, and your company still decides who handles urgent jobs, prices and scheduling. Test it with your own situations before letting it answer customers.
 
-## Myth 1: "It'll sound like a robot"
+## Will an AI receptionist sound natural to callers?
 
-Most people's picture of phone automation is the old phone tree: "Press 1 for sales, press 2 for service." Modern voice AI works very differently.
+It depends on the system and how it's set up. Listen for whether the assistant interrupts, mishears addresses, repeats questions, or gives an answer you didn't approve. A pleasant voice isn't enough if the details passed to your team are wrong.
 
-It speaks in a natural voice, understands normal conversation instead of keywords, handles interruptions, and responds to what the caller actually said. If someone says "My AC stopped working and it's really hot in here," it can respond with empathy and move straight to booking help.
+Tell callers that they're speaking with an AI assistant. Buckhead AI sets agents up by default to identify themselves as AI, and callers can ask for a person.
 
-And here's what matters most: callers care far more that someone answered and helped them than who answered. The real alternative to an AI receptionist usually isn't a perfect human receptionist. It's voicemail.
+**Sample call, written for illustration:**
+> Homeowner: "There's water under my kitchen sink. Can someone come look at it?"
+> AI receptionist: "I'm the AI assistant for [Business]. I can take your details for the plumbing team. What's the address and the best number to reach you?"
 
-## Myth 2: "It's meant to replace my front desk"
+## Does an AI receptionist replace your office staff?
 
-For most small businesses, an AI receptionist works alongside the team. It covers the moments people physically can't:
+It doesn't have to. A business can use one after hours, or only when the team doesn't pick up. Office staff can continue to handle existing customers, changes to jobs and anything that needs judgment.
 
-- **After hours**, when the office is closed
-- **Weekends and holidays**
-- **Lunch breaks and busy check-in times**
-- **When two or three calls come in at once**
-- **When the owner or tech is on a job** and can't pick up
+You can use the calls themselves to decide which arrangement fits. Review a month of your phone records and separate missed calls into after-hours calls, calls missed during jobs, and calls missed when the office was busy.
 
-Many businesses set it to answer only after hours or only when nobody picks up within a few rings. Your staff keep handling the calls they're there for, and the calls that used to go to voicemail get answered.
+## What should an AI receptionist never decide on its own?
 
-## Myth 3: "Setting it up will be a big tech project"
+Write these limits down before setup:
 
-It shouldn't be your project. A good setup works like this:
+- **Final prices.** Let the assistant share only fees you've approved, such as a diagnostic fee. Leave repair and replacement prices to your estimator.
+- **Roof insurance questions.** Record whether the customer mentions an insurance claim and pass it to your team. The assistant shouldn't say whether damage is covered.
+- **Appointments.** Confirm a time only if the assistant has access to current availability and you've allowed it to book.
+- **Urgent situations.** Follow the instructions your company gives. For a roofing company, emergency procedures stay with the roofer.
+- **Complaints.** Take the details and send them to a person.
 
-1. **Learn the business.** Services, hours, service area, policies, common questions, and how you want pricing handled.
-2. **Build the receptionist around it.** Its script, its tone, what it can answer, and what it hands off to a person.
-3. **Connect your calendar** so it can book real appointments.
-4. **Test it together** before it ever takes a live call.
-5. **Keep it running.** Review calls, update answers when things change, and improve it over time.
+**Sample call, written for illustration:**
+> Homeowner: "The storm knocked off some shingles. Will my insurance pay for a new roof?"
+> AI receptionist: "I can't say what your insurance covers. I can record an inspection request for the roofing team and note that you have a question about insurance."
 
-As the owner, your part is a conversation about how your business works, then reviewing it before launch.
+## How much setup does the business owner need to do?
 
-## What an AI receptionist actually does on a call
+You need to provide your services, service area, hours, common questions and handoff rules, then review the setup. Buckhead AI builds, runs, monitors and tunes the system.
 
-- Answers on the first ring with your business name
-- Figures out what the caller needs
-- Answers common questions using information you've approved
-- Collects the caller's name, number and details
-- Books the appointment or flags urgent calls to your team
-- Sends you a summary of every call
+With Buckhead AI, you can do this in writing. Request a free custom demo, try it on your own time, and email any changes. If you want to proceed, you approve a written proposal and complete setup by email.
 
-## Who it's a good fit for
+## How should you test an AI receptionist before launch?
 
-Any business where the phone brings in revenue and calls get missed: med spas, HVAC and plumbing companies, roofers, real estate teams, law firms, dental offices, property managers and more.
+Try at least these cases:
 
-## What happens after the call
+1. A routine request within your service area.
+2. A caller outside your service area.
+3. An urgent problem after hours.
+4. A question about price.
+5. A caller who wants a person.
+6. A caller who changes or corrects their address.
 
-Answering is only half the job. For businesses that send quotes, the follow-up is where many jobs are won or lost. A simple schedule works: day 1 to confirm the quote arrived, day 3 to answer a common question, day 7 to offer two dates, day 14 to close the loop. The same AI can send those texts automatically and stop the moment the customer replies. [See the full quote follow-up sequence and tracker](/quote-follow-up).
+Check both what the assistant says and what your team receives. If the on-call person doesn't respond to an alert, your company should have a backup rule.
+
+## How much does an AI receptionist cost at Buckhead AI?
+
+Buckhead AI's starter price is $287/month plus $251 one-time setup for one AI agent. The agent can answer calls, reply to new leads, or follow up on quotes. Combining several agents is quoted separately in writing. The service is month-to-month, with cancellation on 30 days' notice.
 
 ## Frequently asked questions
 
+**Can an AI receptionist follow up on quotes too?**
+Buckhead AI also offers a separate [quote follow-up system](/quote-follow-up). It sends approved texts on day 1, 3, 7 and 14 and stops when the customer replies.
+
 **What happens if the AI doesn't know an answer?**
-It says so politely, takes the caller's details, and passes the question to your team, just like a new receptionist would.
+It should say it doesn't know, take the caller's details and pass the question to your team. Test this before launch.
 
-**Can callers ask to speak to a person?**
-Yes. You decide how that's handled: a transfer during business hours, or a callback request after hours.
+**Where can I read about how call information is handled?**
+See Buckhead AI's [privacy policy](/privacy). Ask about storage and access for your specific setup before approving a proposal.
 
-**Is the call information private?**
-Call details go to your business only. A good provider will walk you through how data is stored and who can access it.
+## See how it would answer for your company
 
-## Find out where AI fits in your business
-
-Buckhead AI sets up AI receptionists, lead follow-up and automations for small businesses, based in Atlanta and serving clients nationwide. [Get a free custom demo](/demo?src=blog-myths) built on your business, no call needed. Not sure where to start? [Take the free AI Fit Check](/quiz).
+Buckhead AI builds and runs AI agents for plumbing and roofing companies. Atlanta-based, serving businesses across the US. [Get a free custom demo](/demo?src=blog-myths) built on your business.

@@ -9,6 +9,7 @@
   gtag('js', new Date());
   gtag('config', 'G-PPDL42P7N1');
 </script>
+<script src="/src-track.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your AI Receptionist Demo | Buckhead AI</title>
@@ -94,7 +95,7 @@ details p{color:#3F4651;line-height:1.6;margin:10px 0 0}
 <ol style="color:#3F4651;line-height:1.7;padding-left:20px;margin:14px 0 0">
 <li>It picks up only the calls your team misses and after-hours calls, through call forwarding. You keep your number.</li>
 <li>We connect it to how you book and who gets urgent calls, then tune it with you.</li>
-<li>Live within about 48 hours. Month-to-month, so it has to earn its keep.</li>
+<li>Live in about 48 hours. Month-to-month, so it has to earn its keep.</li>
 </ol>
 </section>
 
@@ -109,8 +110,8 @@ details p{color:#3F4651;line-height:1.6;margin:10px 0 0}
 
 <section class="sec offer" id="start">
 <div style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F5FBF">Founding client offer</div>
-<h2 class="serif" style="font-size:32px;margin:10px 0 0">$350 a month. Setup waived.</h2>
-<p style="color:#3F4651;line-height:1.6;margin:10px 0 0">The usual $800 setup is waived for our first three clients. Month-to-month, cancel anytime. All we ask is an honest review if you like it.</p>
+<h2 class="serif" style="font-size:32px;margin:10px 0 0">$287 a month + $251 one-time setup.</h2>
+<p style="color:#3F4651;line-height:1.6;margin:10px 0 0">Includes 755 minutes each month, then $0.30 per extra minute. Month-to-month, cancel with 30 days' notice.</p>
 <form name="start-request" method="POST" data-netlify="true" netlify-honeypot="company_url" action="/start-thanks" style="margin-top:20px">
 <input type="hidden" name="form-name" value="start-request">
 <p style="display:none"><label>Leave blank <input name="company_url"></label></p>
@@ -119,12 +120,12 @@ details p{color:#3F4651;line-height:1.6;margin:10px 0 0}
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 16px">
 <label class="fl">Your name<input class="fld" name="name" required autocomplete="name"></label>
 <label class="fl">Email<input class="fld" type="email" name="email" required autocomplete="email"></label>
-<label class="fl">Cell<input class="fld" type="tel" name="phone" required autocomplete="tel"></label>
+<label class="fl">Cell (optional)<input class="fld" type="tel" name="phone" autocomplete="tel"></label>
 <label class="fl">Anything it should say differently? (optional)<input class="fld" name="tweaks"></label>
 </div>
 <label style="display:flex;gap:10px;margin-top:18px;font-size:14px;color:#3F4651;line-height:1.5"><input type="checkbox" name="consent" value="yes" required style="width:20px;height:20px;flex:0 0 auto;accent-color:#1F5FBF"><span>Buckhead AI may contact me to set this up and send my first invoice. I agree to the <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>.</span></label>
 <button type="submit" class="btn" style="margin-top:20px;width:100%">Get started →</button>
-<p style="font-size:14px;color:#5B6472;margin:12px 0 0;text-align:center">Nothing is charged here. Cyril confirms details and sends your first invoice. Not ready? <a href="https://calendar.app.google/gD7fmiMYS3HJA9T5A" target="_blank" rel="noopener">Book 15 minutes</a> or reply to the email.</p>
+<p style="font-size:14px;color:#5B6472;margin:12px 0 0;text-align:center">Nothing is charged here. Cyril confirms details and sends your first invoice. Not ready? Reply to the email.</p>
 </form>
 </section>
 <p style="font-size:13px;color:#5B6472;margin:24px 0 0">Demo only: it can't see your real calendar yet, so the times it offers are examples. Calls in this demo may be recorded to improve it.</p>
@@ -143,7 +144,7 @@ function key(){return 'bai_demo_'+slug}
 function used(){try{return +localStorage.getItem(key())||0}catch(e){return 0}}
 function bump(){try{localStorage.setItem(key(),used()+1)}catch(e){}}
 function refresh(){ if(inCall)return; var left=MAX_TRIES-used(); $('mic').disabled=left<=0; $('mic').classList.remove('live');
- if(left<=0){$('mic-title').textContent='You\u2019ve used your demo calls';$('mic-note').innerHTML='Want more time with it? <a href="#start" style="color:#7FB2F0">Get started</a> or <a href="https://calendar.app.google/gD7fmiMYS3HJA9T5A" style="color:#7FB2F0" target="_blank" rel="noopener">book 15 minutes</a>.';}
+ if(left<=0){$('mic-title').textContent='You\u2019ve used your demo calls';$('mic-note').innerHTML='Want more time with it? <a href="#start" style="color:#7FB2F0">Get started</a> or reply to the email.';}
  else{$('mic-title').textContent='Talk to your AI';$('mic-note').textContent='Uses your microphone \u00b7 3-minute calls \u00b7 '+left+' of '+MAX_TRIES+' left';}}
 function endCall(){inCall=false;clearTimeout(timer);try{vapi&&vapi.stop()}catch(e){}refresh()}
 function vars(){var k=['agent_name','business_name','industry','city','services','hours','after_hours','booking_rule','urgent_rule','never_say','faq'],o={};k.forEach(function(x){o[x]=cfg[x]||''});return o}

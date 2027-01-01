@@ -72,8 +72,8 @@ In most cases, yes. It can work with common booking systems or a shared calendar
 Whatever you decide. Many spas give ranges or say pricing is confirmed at the consult.
 
 **How long does setup take?**
-We usually have a med spa receptionist live in under three weeks, including training it on your services and testing it with your team.
+We usually have a med spa receptionist live in about 48 hours, including training it on your services and testing it with your team.
 
 ## Hear it for yourself
 
-Buckhead AI sets up AI receptionists and follow-up for med spas, based in Atlanta and working with practices nationwide. [Get a free custom demo](/demo?src=blog-medspa) trained on your spa, no call needed. Not sure where to start? [Take the free AI Fit Check](/quiz).
+Buckhead AI sets up AI receptionists and follow-up for med spas, based in Atlanta and working with practices nationwide. [Get a free custom demo](/demo?src=blog-medspa) trained on your spa. Not sure where to start? [Take the free AI Fit Check](/quiz).

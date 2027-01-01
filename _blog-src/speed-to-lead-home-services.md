@@ -63,4 +63,4 @@ Be upfront if they ask. Most care that they got a fast, useful answer, and a per
 
 ## See it on your business
 
-Buckhead AI sets up lead replies, quote follow-up and AI for home-service businesses, based in Atlanta and serving clients nationwide. [Get a free custom demo](/demo?src=blog-speed-home) built on your business, no call needed.
+Buckhead AI sets up lead replies, quote follow-up and AI for home-service businesses, based in Atlanta and serving clients nationwide. [Get a free custom demo](/demo?src=blog-speed-home) built on your business.

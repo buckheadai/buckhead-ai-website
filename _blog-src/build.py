@@ -8,6 +8,7 @@ header_block=src[src.index("<body>"):src.index("</header>")+len("</header>")].re
 import re as _re
 header_block=_re.sub(r'<a class="btn" href="/#book"([^>]*)>Book a call</a>', r'<a class="btn" href="/demo?src=blog-nav"\1>Free custom demo</a>', header_block)
 header_block=_re.sub(r'href="/demo\?src=[a-z-]+"', 'href="/demo?src=blog-nav"', header_block)
+QUOTE_SLUGS={"how-to-follow-up-on-a-contractor-quote","what-to-do-when-a-quote-goes-quiet","roof-replacement-estimate-follow-up","follow-up-on-water-heater-quote"}
 footer_block=src[src.index("<footer"):]
 style_block=src[src.index("<style>"):src.index("</style>")+8] if "<style>" in src else ""
 fonts='<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">'
@@ -33,6 +34,7 @@ def page(title, desc, canon, body, ld, ogtype="article"):
   gtag('js', new Date());
   gtag('config', 'G-PPDL42P7N1');
 </script>
+<script src="/src-track.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
@@ -86,7 +88,10 @@ for p in live:
 <p class="meta" style="margin-top:40px;border-top:1px solid #DCE3EE;padding-top:20px"><strong>About the author:</strong> Cyril Abraham is the founder of Buckhead AI in Atlanta. He has built software for small businesses since founding Buckhead Apps in 2016, and now sets up AI that answers leads and follows up on quotes.</p>
 <div class="cta" style="background:#F4F7FB;color:#3F4651"><h2 style="color:#0B1220;margin-top:0">Related reading</h2><ul>{"".join(f'<li><a href="/blog/{q["slug"]}" style="color:#1F5FBF">{html.escape(q["title"])}</a></li>' for q in [x for x in reversed(live) if x["slug"]!=p["slug"]][:2])}<li><a href="/" style="color:#1F5FBF">How Buckhead AI helps home-service businesses answer every lead</a></li><li><a href="/demo?src=blog-related" style="color:#1F5FBF">Get a free custom demo built on your business</a></li></ul></div>
 </main>"""
-    open(f"{SITE}/blog/{p['slug']}.html","w").write(page(f"{p['title']} | Buckhead AI", p["description"], canon, body, ld))
+    out=page(f"{p['title']} | Buckhead AI", p["description"], canon, body, ld)
+    if p["slug"] in QUOTE_SLUGS:
+        out=out.replace('href="/demo?src=blog-nav"','href="/quote-follow-up/demo?src=blog-nav"').replace('href="/demo?src=blog-related"','href="/quote-follow-up/demo?src=blog-related"')
+    open(f"{SITE}/blog/{p['slug']}.html","w").write(out)
 cards="".join(f"""<article class="card"><a href="/blog/{p['slug']}.html"><p class="eyebrow" style="color:#1F5FBF;margin:0">{html.escape(p['niche'])}</p><h3>{html.escape(p['title'])}</h3><p style="color:#3F4651;margin:0">{html.escape(p['description'])}</p><p class="meta" style="margin-bottom:0">{nice(p['date'])}</p></a></article>""" for p in reversed(live))
 idx=f"""<main class="wrap" style="padding-top: 64px; padding-bottom: 96px">
 <p class="eyebrow" style="color:#1F5FBF;margin:0">Blog</p>

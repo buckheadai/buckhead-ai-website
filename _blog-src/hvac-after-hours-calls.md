@@ -63,8 +63,8 @@ It can explain your diagnostic or trip fee, if you choose to share it, and book 
 Yes. It can recognize returning customers and follow different rules for plan members.
 
 **How fast can it be set up?**
-Most HVAC setups are live in under three weeks.
+Most HVAC setups are live in about 48 hours.
 
 ## See how it would sound for your company
 
-Buckhead AI sets up AI that answers calls and follows up on quotes for HVAC and home service companies, based in Atlanta and serving contractors nationwide. [Get a free custom demo](/demo?src=blog-hvac) built on your company, no call needed. Not sure where to start? [Take the free AI Fit Check](/quiz).
+Buckhead AI sets up AI that answers calls and follows up on quotes for HVAC and home service companies, based in Atlanta and serving contractors nationwide. [Get a free custom demo](/demo?src=blog-hvac) built on your company. Not sure where to start? [Take the free AI Fit Check](/quiz).

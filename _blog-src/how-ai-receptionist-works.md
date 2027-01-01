@@ -57,7 +57,7 @@ For businesses that send quotes, the AI can keep going after the call: a text on
 4. **Test:** you call it, try to stump it, and we refine it.
 5. **Launch and improve:** it goes live, and we review calls and update it as your business changes.
 
-Most small businesses are live in under three weeks.
+Most small businesses are live in about 48 hours.
 
 ## Frequently asked questions
 
@@ -72,4 +72,4 @@ Any business where the phone brings in revenue: med spas, HVAC, plumbing, roofin
 
 ## Hear one in action
 
-Buckhead AI sets up AI receptionists and quote follow-up for small businesses, based in Atlanta and serving clients nationwide. [Get a free custom demo](/demo?src=blog-howitworks) trained on your business, no call needed, or [hear a sample call](/#demo) on our homepage.
+Buckhead AI sets up AI receptionists and quote follow-up for small businesses, based in Atlanta and serving clients nationwide. [Get a free custom demo](/demo?src=blog-howitworks) trained on your business, or [hear a sample call](/#demo) on our homepage.

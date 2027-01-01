@@ -66,8 +66,8 @@ Yes. It can ask about the property, timeline and motivation, then book a listing
 Many portal leads arrive by phone or email, and the assistant can respond to those the same way.
 
 **How long does setup take?**
-Most real estate team setups are live in under three weeks.
+Most real estate team setups are live in about 48 hours.
 
 ## Stop losing leads overnight
 
-Buckhead AI sets up AI assistants that reply to leads in seconds and follow up for real estate teams, based in Atlanta and serving teams nationwide. [Get a free custom demo](/demo?src=blog-realestate) built on your team, no call needed. Not sure where to start? [Take the free AI Fit Check](/quiz).
+Buckhead AI sets up AI assistants that reply to leads in seconds and follow up for real estate teams, based in Atlanta and serving teams nationwide. [Get a free custom demo](/demo?src=blog-realestate) built on your team. Not sure where to start? [Take the free AI Fit Check](/quiz).
