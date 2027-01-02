@@ -30,7 +30,7 @@
 - Quote and lead follow-up: scheduled texts on day 1, 3, 7 and 14 that stop when the customer replies, plus a tracker of quotes gone quiet
 
 ## Pricing & timeline
-- Starter (one AI agent): $287/month plus $251 one-time setup, 755 minutes included each month, then $0.30 per extra minute. Month-to-month, cancel with 30 days' notice.
+- Starter (one AI agent): $287/month plus $251 one-time setup, 755 minutes included each month, then $0.30 per extra minute. Month-to-month. Cancel anytime; it takes effect at the end of your current billing period, with no refunds for partial months.
 - Setup timeline: most setups go live in about 48 hours. Larger multi-agent builds are quoted in writing after a free custom demo.
 
 ## What it is not

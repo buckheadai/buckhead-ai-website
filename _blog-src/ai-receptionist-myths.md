@@ -59,7 +59,7 @@ Check both what the assistant says and what your team receives. If the on-call p
 
 ## How much does an AI receptionist cost at Buckhead AI?
 
-Buckhead AI's starter price is $287/month plus $251 one-time setup for one AI agent. The agent can answer calls, reply to new leads, or follow up on quotes. Combining several agents is quoted separately in writing. The service is month-to-month, with cancellation on 30 days' notice.
+Buckhead AI's starter price is $287/month plus $251 one-time setup for one AI agent. The agent can answer calls, reply to new leads, or follow up on quotes. Combining several agents is quoted separately in writing. The service is month-to-month. Cancel anytime; it takes effect at the end of your current billing period, with no refunds for partial months.
 
 ## Frequently asked questions
 
