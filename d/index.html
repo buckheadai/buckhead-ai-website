@@ -79,6 +79,7 @@ details p{color:#3F4651;line-height:1.6;margin:10px 0 0}
 <section class="sec talk">
 <button class="mic" id="mic" aria-label="Talk to your AI"><svg width="40" height="40" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg></button>
 <div class="serif" id="mic-title" style="font-size:26px">Talk to your AI</div>
+<div id="mic-timer" hidden style="font-variant-numeric:tabular-nums;font-weight:700;font-size:22px;margin-top:8px"></div>
 <div id="mic-note" style="color:#9AA6B8;font-size:14px">Uses your microphone · works on phone or computer</div>
 <div class="try"><span>“Can I book an appointment?”</span><span>“How much does it cost?”</span><span>“This is an emergency”</span><span>“Can I talk to a real person?”</span><span>“Are you a robot?”</span></div>
 <div id="tr" aria-live="polite"></div>
@@ -141,20 +142,24 @@ details p{color:#3F4651;line-height:1.6;margin:10px 0 0}
 </main>
 </div>
 <script>
-var VAPI_PUBLIC_KEY='130b38ac-a5b9-4f41-a2e7-91248276fc17';
+var VAPI_PUBLIC_KEY='e55ef193-4c35-4545-909e-9e64c3e950fe';
 var ASSISTANT='76c8099c-c58d-42fb-bb30-24246842f6e3';
 var MAX_TRIES=3, MAX_SECONDS=180;
 var $=function(id){return document.getElementById(id)};
 var slug=(new URLSearchParams(location.search).get('b')||location.pathname.replace(/^\/d\/?/,'').replace(/\/$/,'')).toLowerCase().replace(/[^a-z0-9-]/g,'');
-var cfg=null, vapi=null, inCall=false, timer=null;
+var cfg=null, vapi=null, inCall=false, timer=null, tick=null, startedAt=0;
 function esc(s){var d=document.createElement('div');d.textContent=s==null?'':String(s);return d.innerHTML}
-function key(){return 'bai_demo_'+slug}
-function used(){try{return +localStorage.getItem(key())||0}catch(e){return 0}}
-function bump(){try{localStorage.setItem(key(),used()+1)}catch(e){}}
+function dayKey(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+function key(){return 'bai_demo_day_'+slug}
+function used(){try{var raw=JSON.parse(localStorage.getItem(key())||'null');return raw&&raw.day===dayKey()?(+raw.count||0):0}catch(e){return 0}}
+function bump(){try{localStorage.setItem(key(),JSON.stringify({day:dayKey(),count:used()+1}))}catch(e){}}
+function mmssLeft(sec){sec=Math.max(0,sec);return Math.floor(sec/60)+':'+(sec%60<10?'0':'')+(sec%60)}
+function stopTimer(){clearTimeout(timer);clearInterval(tick);timer=null;tick=null;if($('mic-timer')){$('mic-timer').hidden=true;$('mic-timer').textContent=''}}
+function startTimer(){stopTimer();startedAt=Date.now();$('mic-timer').hidden=false;function paint(){var left=MAX_SECONDS-Math.floor((Date.now()-startedAt)/1000);$('mic-timer').textContent=mmssLeft(left)+' left';if(left<=0)endCall()}paint();tick=setInterval(paint,250);timer=setTimeout(endCall,MAX_SECONDS*1000)}
 function refresh(){ if(inCall)return; var left=MAX_TRIES-used(); $('mic').disabled=left<=0; $('mic').classList.remove('live');
- if(left<=0){$('mic-title').textContent='You\u2019ve used your demo calls';$('mic-note').innerHTML='Want more time with it? <a href="#start" style="color:#7FB2F0">Get started</a> or reply to the email.';}
- else{$('mic-title').textContent='Talk to your AI';$('mic-note').textContent='Uses your microphone \u00b7 3-minute calls \u00b7 '+left+' of '+MAX_TRIES+' left';}}
-function endCall(){inCall=false;clearTimeout(timer);try{vapi&&vapi.stop()}catch(e){}refresh()}
+ if(left<=0){$('mic-title').textContent='You\u2019ve used today\u2019s demo calls';$('mic-note').innerHTML='You can try again tomorrow. Want one trained on your business? <a href="/demo?src=demo-limit" style="color:#7FB2F0">Get a free custom demo</a>.';}
+ else{$('mic-title').textContent='Talk to your AI';$('mic-note').textContent='Uses your microphone \u00b7 3-minute calls \u00b7 '+left+' of '+MAX_TRIES+' left today';}}
+function endCall(){inCall=false;stopTimer();try{vapi&&vapi.stop()}catch(e){}refresh()}
 function vars(){var k=['agent_name','business_name','industry','city','services','hours','after_hours','booking_rule','urgent_rule','never_say','faq'],o={};k.forEach(function(x){o[x]=cfg[x]||''});return o}
 fetch('/demos/'+slug+'.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(c){
  if(!slug||c.active===false)throw 0; cfg=c; document.title=c.business_name+' AI receptionist demo | Buckhead AI';
@@ -169,12 +174,12 @@ $('mic').addEventListener('click',function(){
  $('mic-title').textContent='Connecting\u2026';$('mic').disabled=true;
  import('https://esm.sh/@vapi-ai/web').then(function(mod){var Vapi=mod.default||mod;
   if(!vapi){vapi=new Vapi(VAPI_PUBLIC_KEY);var lines=[];
-   vapi.on('call-start',function(){inCall=true;lines=[];$('tr').innerHTML='';$('mic').disabled=false;$('mic').classList.add('live');$('mic-title').textContent='Live \u2014 tap to hang up';$('mic-note').textContent='Talk like a real customer would.'});
+   vapi.on('call-start',function(){inCall=true;lines=[];$('tr').innerHTML='';$('mic').disabled=false;$('mic').classList.add('live');$('mic-title').textContent='Live \u2014 tap to hang up';$('mic-note').textContent='Talk like a real customer would.';startTimer()});
    vapi.on('message',function(m){if(m.type==='transcript'&&m.transcriptType==='final'){lines.push([m.role==='assistant'?cfg.agent_name:'You',m.transcript]);$('tr').innerHTML=lines.slice(-6).map(function(l){return '<p><b>'+esc(l[0])+':</b> '+esc(l[1])+'</p>'}).join('')}});
    vapi.on('call-end',endCall);
    vapi.on('error',function(){endCall();$('mic-title').textContent='Couldn\u2019t connect';$('mic-note').textContent='Check microphone access and try again.'});}
   bump(); try{gtag('event','demo_call',{demo:slug})}catch(e){}
-  vapi.start(ASSISTANT,{variableValues:vars()}); timer=setTimeout(endCall,MAX_SECONDS*1000);
+  vapi.start(ASSISTANT,{variableValues:vars()});
  }).catch(function(){$('mic-title').textContent='Couldn\u2019t load the demo';$('mic').disabled=false});
 });
 </script>
