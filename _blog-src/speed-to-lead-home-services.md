@@ -59,7 +59,7 @@ A useful automatic reply is. It should mention their request, ask a real questio
 No. It can start with your business number and a simple tracker. If you already use a CRM or field-service tool, it can be connected.
 
 **Will customers know it's automated?**
-By default, your agent introduces itself as your business's virtual assistant (for example, 'Hi, this is Lisa, Texas Born Plumbing's virtual assistant'). You can change the greeting. Most care that they got a fast, useful answer, and a person steps in whenever it matters.
+By default, your agent introduces itself as your business's virtual assistant (for example, 'Hi, this is Lisa, Lakeside Plumbing's virtual assistant'). You can change the greeting. Most care that they got a fast, useful answer, and a person steps in whenever it matters.
 
 **What are the terms?**
 See our [Service Terms](/service-terms).

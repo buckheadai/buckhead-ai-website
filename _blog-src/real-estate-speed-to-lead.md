@@ -57,7 +57,7 @@ Each message should add something new. The same AI assistant that replies in sec
 ## Frequently asked questions
 
 **Will leads know they're talking to AI?**
-By default, your agent introduces itself as your business's virtual assistant (for example, 'Hi, this is Lisa, Texas Born Plumbing's virtual assistant'). You can change the greeting. Most leads care most about getting fast, useful answers and a booked time.
+By default, your agent introduces itself as your business's virtual assistant (for example, 'Hi, this is Lisa, Lakeside Plumbing's virtual assistant'). You can change the greeting. Most leads care most about getting fast, useful answers and a booked time.
 
 **Can it handle seller leads too?**
 Yes. It can ask about the property, timeline and motivation, then book a listing consultation.
