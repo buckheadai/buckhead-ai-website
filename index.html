@@ -194,6 +194,7 @@ details{overflow:hidden}
 <div id="live-title" style="font-weight: 700; font-size: 18px; margin-top: 14px">Tap to talk to the AI</div>
 <div id="live-timer" hidden style="font-variant-numeric: tabular-nums; font-weight: 700; font-size: 22px; margin-top: 10px; color: #FFFFFF" aria-live="off"></div>
 <div id="live-note" style="color: #9AA6B8; font-size: 14px; margin-top: 6px">You’re talking with an AI. Uses your mic · 2-minute limit · 3 demos per day<br><span style="font-size:12px">By tapping, you agree the call may be recorded and transcribed. <a href="/privacy" style="color:#9AA6B8">Privacy</a></span></div>
+<div id="live-end-cta" hidden style="margin-top: 20px"><a class="btn" href="/demo" style="background: #FFFFFF; color: #0B1220; justify-content: center; text-align: center; line-height: 1.3; padding: 10px 24px; max-width: 100%; box-sizing: border-box">Get a free custom demo →</a></div>
 </div>
 <div style="border-top: 1px solid #24324A; padding: 20px 24px; font-size: 14px; line-height: 1.55" aria-live="polite">
 <div style="color: #7FB2F0; font-weight: 700; font-size: 12px; letter-spacing: .1em; text-transform: uppercase">Transcript</div>
@@ -444,8 +445,25 @@ var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each 
     else if (left <= 0) { $('live-title').textContent = 'You’ve used today’s live demos'; $('live-note').innerHTML = 'You can try again tomorrow. Want one trained on your business? <a href="/demo?src=home-limit" style="color:#7FB2F0">Get a free custom demo →</a>'; }
     else { $('live-title').textContent = 'Tap to talk to the AI'; $('live-note').textContent = 'You’re talking with an AI. Uses your mic · 2-minute limit · ' + left + ' of ' + LIVE_LIMIT_PER_DAY + ' demos left today'; }
   }
+  function trackLive(name, params) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
+  }
+  var liveConnected = false, liveIndustry = '', liveCallStart = 0;
+  function liveStarted(industry) {
+    if (liveConnected) return;
+    liveConnected = true; liveIndustry = industry; liveCallStart = Date.now();
+    $('live-end-cta').hidden = true;
+    trackLive('live_demo_start', { industry: liveIndustry });
+  }
+  function liveEnded() {
+    $('live-end-cta').hidden = false;
+    if (!liveConnected) return;
+    liveConnected = false;
+    var duration = Math.max(0, Math.round((Date.now() - liveCallStart) / 1000));
+    trackLive('live_demo_end', { industry: liveIndustry, duration_sec: duration });
+  }
   function endCall() {
-    inCall = false; stopTimer();
+    inCall = false; liveEnded(); stopTimer();
     try { vapi && vapi.stop(); } catch (e) {}
     refreshLive();
   }
@@ -457,6 +475,7 @@ var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each 
     if (used() >= LIVE_LIMIT_PER_DAY || !VAPI_ASSISTANTS[ind]) { refreshLive(); return; }
     $('live-title').textContent = 'Connecting…'; $('live-btn').disabled = true;
     var assistantId = VAPI_ASSISTANTS[ind];
+    var callIndustry = ind;
     fetch('/.netlify/functions/demo-token', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -473,7 +492,7 @@ var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each 
       if (vapi) { try { vapi.stop(); } catch (e) {} }
       vapi = new Vapi(res.body.token);
         var lines = [];
-        vapi.on('call-start', function () { inCall = true; lines = []; showTranscript([]); $('tr-more').style.display = 'none'; $('live-btn').disabled = false; $('live-title').textContent = 'Live — tap to hang up'; $('live-note').textContent = 'Talk like a real customer would.'; startTimer(); });
+        vapi.on('call-start', function () { liveStarted(callIndustry); inCall = true; lines = []; showTranscript([]); $('tr-more').style.display = 'none'; $('live-btn').disabled = false; $('live-title').textContent = 'Live — tap to hang up'; $('live-note').textContent = 'Talk like a real customer would.'; startTimer(); });
         vapi.on('message', function (m) {
           if (m.type === 'transcript' && m.transcriptType === 'final') { lines.push([m.role === 'assistant' ? 'AI' : 'You', m.transcript]); showTranscript(lines.slice(-6)); }
         });
@@ -489,6 +508,22 @@ var LIVE_MAX_SECONDS = 120;          // also set "Max duration" to 120s on each 
     });
   });
   setInd('plumbing'); setMode('sample');
+
+  // Deep links open the live demo tab without starting a call.
+  function isLiveDeepLink() { return location.hash === '#try-live' || location.hash === '#demo'; }
+  function scrollToLiveDemo() {
+    if (isLiveDeepLink()) $('demo').scrollIntoView({ block: 'start', behavior: 'auto' });
+  }
+  function openLiveDeepLink() {
+    if (!isLiveDeepLink()) return;
+    setMode('live');
+    scrollToLiveDemo();
+    requestAnimationFrame(scrollToLiveDemo);
+  }
+  window.addEventListener('hashchange', openLiveDeepLink);
+  window.addEventListener('load', scrollToLiveDemo);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) openLiveDeepLink(); });
+  openLiveDeepLink();
 
   var countTimer=null, shown=0;
   function countTo(el,target){ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(target);shown=target;return;} cancelAnimationFrame(countTimer); var from=shown,t0=performance.now(); (function step(t){var p=Math.min(1,(t-t0)/450); var v=from+(target-from)*(1-Math.pow(1-p,3)); el.textContent=fmt(v); if(p<1) countTimer=requestAnimationFrame(step); else shown=target;})(t0); }
