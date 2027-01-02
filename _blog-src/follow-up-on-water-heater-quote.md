@@ -82,6 +82,10 @@ Yes. Use email if the customer prefers it. The same wording works with small cha
 **What should happen if a customer replies STOP?**
 Stop sending follow-up messages to that customer and record the opt-out.
 
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
+
 ## Get a free custom demo
 
 Buckhead AI builds and runs AI agents for plumbing and roofing companies. Atlanta-based, serving businesses across the US. [Get a free custom quote follow-up demo for your plumbing company](/quote-follow-up/demo?src=blog-plumbing-estimates). We'll email it to you.

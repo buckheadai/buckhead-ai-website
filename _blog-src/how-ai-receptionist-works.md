@@ -57,7 +57,7 @@ For businesses that send quotes, the AI can keep going after the call: a text on
 4. **Test:** you call it, try to stump it, and we refine it.
 5. **Launch and improve:** it goes live, and we review calls and update it as your business changes.
 
-Most small businesses are live in about 48 hours.
+Most small businesses are live in about 48 hours after you complete intake and approve your agent. Texting can take longer while carrier registration clears.
 
 ## Frequently asked questions
 
@@ -69,6 +69,10 @@ Yes. Unlike a single receptionist, it can answer several calls at once.
 
 **What industries is it built for?**
 Any business where the phone brings in revenue: med spas, HVAC, plumbing, roofing, real estate, law firms, dental and medical offices, property management, auto shops and more.
+
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
 
 ## Hear one in action
 

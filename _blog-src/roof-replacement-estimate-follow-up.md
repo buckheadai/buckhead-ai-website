@@ -73,6 +73,10 @@ Have the estimator review the scope, materials and price, and send an updated es
 **Is a final follow-up message necessary?**
 It's optional, but it tells the homeowner that your scheduled messages have ended and that they can still contact you.
 
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
+
 ## Get a free custom demo
 
 Buckhead AI builds and runs AI agents for plumbing and roofing companies. Atlanta-based, serving businesses across the US. Tell us how you send and track estimates, and [get a free custom quote follow-up demo](/quote-follow-up/demo?src=blog-roofing-estimates). We'll email you sample follow-up messages and a sample tracker.

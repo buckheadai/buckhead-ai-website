@@ -69,6 +69,8 @@ for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),"*.md
 posts.sort(key=lambda p:p["date"])
 publish_through = sys.argv[1] if len(sys.argv)>1 else "9999-12-31"
 live=[p for p in posts if p["date"]<=publish_through]
+UNLISTED={"med-spa-missed-calls","real-estate-speed-to-lead"}  # stay live, but not listed or linked
+listed=[p for p in live if p["slug"] not in UNLISTED]
 os.makedirs(f"{SITE}/blog",exist_ok=True)
 def nice(d): return datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
 for f_ in glob.glob(f"{SITE}/blog/*.html"):
@@ -86,17 +88,17 @@ for p in live:
 <p class="meta">By Cyril Abraham, Founder of Buckhead AI · {nice(p['date'])}</p>
 {htmlbody}
 <p class="meta" style="margin-top:40px;border-top:1px solid #DCE3EE;padding-top:20px"><strong>About the author:</strong> Cyril Abraham is the founder of Buckhead AI in Atlanta. He has built software for small businesses since founding Buckhead Apps in 2016, and now sets up AI that answers leads and follows up on quotes.</p>
-<div class="cta" style="background:#F4F7FB;color:#3F4651"><h2 style="color:#0B1220;margin-top:0">Related reading</h2><ul>{"".join(f'<li><a href="/blog/{q["slug"]}" style="color:#1F5FBF">{html.escape(q["title"])}</a></li>' for q in [x for x in reversed(live) if x["slug"]!=p["slug"]][:2])}<li><a href="/" style="color:#1F5FBF">How Buckhead AI helps home-service businesses answer every lead</a></li><li><a href="/demo?src=blog-related" style="color:#1F5FBF">Get a free custom demo built on your business</a></li></ul></div>
+<div class="cta" style="background:#F4F7FB;color:#3F4651"><h2 style="color:#0B1220;margin-top:0">Related reading</h2><ul>{"".join(f'<li><a href="/blog/{q["slug"]}" style="color:#1F5FBF">{html.escape(q["title"])}</a></li>' for q in [x for x in reversed(listed) if x["slug"]!=p["slug"]][:2])}<li><a href="/" style="color:#1F5FBF">How Buckhead AI helps home-service businesses answer every lead</a></li><li><a href="/demo?src=blog-related" style="color:#1F5FBF">Get a free custom demo built on your business</a></li></ul></div>
 </main>"""
     out=page(f"{p['title']} | Buckhead AI", p["description"], canon, body, ld)
     if p["slug"] in QUOTE_SLUGS:
         out=out.replace('href="/demo?src=blog-nav"','href="/quote-follow-up/demo?src=blog-nav"').replace('href="/demo?src=blog-related"','href="/quote-follow-up/demo?src=blog-related"')
     open(f"{SITE}/blog/{p['slug']}.html","w").write(out)
-cards="".join(f"""<article class="card"><a href="/blog/{p['slug']}.html"><p class="eyebrow" style="color:#1F5FBF;margin:0">{html.escape(p['niche'])}</p><h3>{html.escape(p['title'])}</h3><p style="color:#3F4651;margin:0">{html.escape(p['description'])}</p><p class="meta" style="margin-bottom:0">{nice(p['date'])}</p></a></article>""" for p in reversed(live))
+cards="".join(f"""<article class="card"><a href="/blog/{p['slug']}.html"><p class="eyebrow" style="color:#1F5FBF;margin:0">{html.escape(p['niche'])}</p><h3>{html.escape(p['title'])}</h3><p style="color:#3F4651;margin:0">{html.escape(p['description'])}</p><p class="meta" style="margin-bottom:0">{nice(p['date'])}</p></a></article>""" for p in reversed(listed))
 idx=f"""<main class="wrap" style="padding-top: 64px; padding-bottom: 96px">
 <p class="eyebrow" style="color:#1F5FBF;margin:0">Blog</p>
 <h1 class="h2" style="margin:10px 0 14px">Practical AI for small businesses</h1>
-<p style="color:#3F4651;font-size:18px;max-width:640px;margin:0 0 36px">Straight answers on putting AI to work for med spas, home services, real estate teams and other local businesses: calls, leads, follow-up, reviews and the busywork in between.</p>
+<p style="color:#3F4651;font-size:18px;max-width:640px;margin:0 0 36px">Straight answers on putting AI to work for plumbing, roofing and other home-service businesses: calls, leads, follow-up, reviews and the busywork in between.</p>
 <div class="grid">{cards}</div>
 </main>"""
 open(f"{SITE}/blog/index.html","w").write(page("Blog | Buckhead AI","Practical guides on putting AI to work in small businesses: missed calls, lead follow-up, reviews and the busywork in between.","https://buckheadai.co/blog",idx,{"@context":"https://schema.org","@type":"Blog","name":"Buckhead AI Blog","url":"https://buckheadai.co/blog"},"website"))

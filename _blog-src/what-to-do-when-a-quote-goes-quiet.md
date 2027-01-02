@@ -67,6 +67,10 @@ Check the scope, price, availability and any expiration date on the original quo
 **Can AI handle replies to quote follow-ups?**
 Buckhead AI's quote follow-up system stops when the customer replies and sends the reply to you or your office. A person on your team handles questions about price, scope and insurance.
 
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
+
 ## See it on your business
 
 Buckhead AI builds and runs [quote follow-up](/quote-follow-up) for plumbing and roofing companies for $287/month plus $251 one-time setup for one AI agent. Atlanta-based, serving businesses across the US. [Get a free custom quote follow-up demo](/quote-follow-up/demo?src=blog-quote-quiet). We'll email it to you.

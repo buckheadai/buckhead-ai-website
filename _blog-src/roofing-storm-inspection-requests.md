@@ -74,6 +74,10 @@ Only if the company has allowed it and the assistant can see current availabilit
 **What does Buckhead AI charge to handle roofing inquiries?**
 Starter is $287/month plus $251 one-time setup for one AI agent. That agent can answer calls, reply to new leads, or follow up on quotes.
 
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
+
 ## Get a free custom demo
 
 Buckhead AI builds and runs AI agents for plumbing and roofing companies. Atlanta-based, serving businesses across the US. [Get a free custom demo for your roofing company](/demo?src=blog-roofing-storm). We'll email it to you.

@@ -1,6 +1,6 @@
 # Buckhead AI
 
-> Buckhead AI is an Atlanta-based AI services company serving businesses across the US. We build and run AI receptionists, lead replies, and quote follow-up systems for plumbing and roofing companies (as well as HVAC and other home-service trades). Main offer: a free custom demo built on your business, with most live setups up and running in about 48 hours. Founder: Cyril Abraham.
+> Buckhead AI is an Atlanta-based AI services company serving businesses across the US. We build and run AI receptionists, lead replies, and quote follow-up systems for plumbing and roofing companies (as well as HVAC and other home-service trades). Main offer: a free custom demo built on your business, with setups live in about 48 hours after you complete intake and approve your agent. Texting can take longer while carrier registration clears. Founder: Cyril Abraham.
 
 ## Key pages
 - [Home](https://buckheadai.co/): services, live voice demo, sample calls, how it works, FAQ
@@ -21,8 +21,6 @@
 - [What to Do After a Quote Goes Unanswered](https://buckheadai.co/blog/what-to-do-when-a-quote-goes-quiet)
 - [Do Plumbers and Roofers Need an AI Receptionist?](https://buckheadai.co/blog/ai-receptionist-myths)
 - [The 9pm "My Heat Just Went Out" Call: How HVAC Companies Can Stop Losing After-Hours Jobs](https://buckheadai.co/blog/hvac-after-hours-calls)
-- [The Most Expensive Call a Med Spa Gets Is the One Nobody Answers](https://buckheadai.co/blog/med-spa-missed-calls)
-- [Speed to Lead: Why Real Estate Teams Lose Buyers After 9pm (and How to Fix It)](https://buckheadai.co/blog/real-estate-speed-to-lead)
 
 ## Services
 - AI receptionist: answers calls 24/7, answers common questions only from information the business approves, books appointments, routes urgent calls to the on-call person, and sends a summary of every call
@@ -31,7 +29,8 @@
 
 ## Pricing & timeline
 - Starter (one AI agent): $287/month plus $251 one-time setup, 755 minutes included each month, then $0.30 per extra minute. Month-to-month. Cancel anytime; it takes effect at the end of your current billing period, with no refunds for partial months.
-- Setup timeline: most setups go live in about 48 hours. Larger multi-agent builds are quoted in writing after a free custom demo.
+- Service terms: [buckheadai.co/service-terms](https://buckheadai.co/service-terms)
+- Setup timeline: live in about 48 hours after you complete intake and approve your agent. Texting can take longer while carrier registration clears. Larger multi-agent builds are quoted in writing after a free custom demo.
 
 ## What it is not
 - Not a human answering service or message-taking line: the AI answers questions, books and routes calls itself, and hands off to a person when it is unsure

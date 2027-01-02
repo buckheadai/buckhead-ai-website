@@ -57,7 +57,7 @@ Each message should add something new. The same AI assistant that replies in sec
 ## Frequently asked questions
 
 **Will leads know they're talking to AI?**
-The assistant is friendly and helpful, and you decide how it introduces itself. Most leads care most about getting fast, useful answers and a booked time.
+By default, your agent introduces itself as your business's virtual assistant (for example, 'Hi, this is Lisa, Texas Born Plumbing's virtual assistant'). You can change the greeting. Most leads care most about getting fast, useful answers and a booked time.
 
 **Can it handle seller leads too?**
 Yes. It can ask about the property, timeline and motivation, then book a listing consultation.
@@ -66,7 +66,11 @@ Yes. It can ask about the property, timeline and motivation, then book a listing
 Many portal leads arrive by phone or email, and the assistant can respond to those the same way.
 
 **How long does setup take?**
-Most real estate team setups are live in about 48 hours.
+Most real estate team setups are live in about 48 hours after you complete intake and approve your agent. Texting can take longer while carrier registration clears.
+
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
 
 ## Stop losing leads overnight
 

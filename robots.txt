@@ -4,6 +4,8 @@ Disallow: /thanks
 Disallow: /demo-thanks
 Disallow: /quote-follow-up/demo-thanks
 Disallow: /start-thanks
+Disallow: /onboard
+Disallow: /onboard-thanks
 Disallow: /d/
 Disallow: /demos/
 Disallow: /social/

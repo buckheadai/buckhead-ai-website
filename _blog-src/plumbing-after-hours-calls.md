@@ -79,6 +79,10 @@ It can share a fee the company has approved for sharing, such as an after-hours 
 **What if the on-call plumber doesn't answer the alert?**
 Decide on a backup before launch, such as a second employee. Don't tell the caller that a plumber is on the way unless someone has confirmed dispatch.
 
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
+
 ## Get a free custom demo
 
 Buckhead AI builds and runs AI agents for plumbing and roofing companies. Atlanta-based, serving businesses across the US. [Get a free custom demo for your plumbing company](/demo?src=blog-plumbing-after-hours). We'll email it to you.

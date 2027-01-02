@@ -72,6 +72,10 @@ It should say it doesn't know, take the caller's details and pass the question t
 **Where can I read about how call information is handled?**
 See Buckhead AI's [privacy policy](/privacy). Ask about storage and access for your specific setup before approving a proposal.
 
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
+
 ## See how it would answer for your company
 
 Buckhead AI builds and runs AI agents for plumbing and roofing companies. Atlanta-based, serving businesses across the US. [Get a free custom demo](/demo?src=blog-myths) built on your business.

@@ -63,7 +63,11 @@ It can explain your diagnostic or trip fee, if you choose to share it, and book 
 Yes. It can recognize returning customers and follow different rules for plan members.
 
 **How fast can it be set up?**
-Most HVAC setups are live in about 48 hours.
+Most HVAC setups are live in about 48 hours after you complete intake and approve your agent. Texting can take longer while carrier registration clears.
+
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
 
 ## See how it would sound for your company
 

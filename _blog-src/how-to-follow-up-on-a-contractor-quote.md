@@ -80,6 +80,10 @@ Pause the automated sequence and answer their question. If they ask you to conta
 **What if the customer went with another contractor?**
 Thank them for letting you know, mark the quote as lost, and stop following up.
 
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
+
 ## See it on your business
 
 Buckhead AI builds and runs AI agents for plumbing and roofing companies. Atlanta-based, serving businesses across the US. [Get a free custom quote follow-up demo](/quote-follow-up/demo?src=blog-quote-texts). We'll email it to you.

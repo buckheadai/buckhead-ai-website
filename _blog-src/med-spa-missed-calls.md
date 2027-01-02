@@ -72,7 +72,11 @@ In most cases, yes. It can work with common booking systems or a shared calendar
 Whatever you decide. Many spas give ranges or say pricing is confirmed at the consult.
 
 **How long does setup take?**
-We usually have a med spa receptionist live in about 48 hours, including training it on your services and testing it with your team.
+We usually have a med spa receptionist live in about 48 hours after you complete intake and approve your agent. Texting can take longer while carrier registration clears. This includes training it on your services and testing it with your team.
+
+**What are the terms?**
+See our [Service Terms](/service-terms).
+
 
 ## Hear it for yourself
 
